@@ -2433,5 +2433,10 @@
     "nominal_miss_rate": 0.1,
     "series": 10
   },
+  "triad_request": {
+    "independence_caveat": "The ten series were measured in parallel on one device over the same two hours. TRIAD treats each as an independent sequence; that assumption is doubtful here, so no certificate from this request supports a deployment claim.",
+    "path": "docs/evidence/triad-request-fez.json",
+    "sha256": "73d12fb1497e818d9c96e065c4e466d6b5fa9523598f734b52a3218a8609fe47"
+  },
   "warning": "Exploratory. The same 12 batches were analysed before; these results generate hypotheses for the independent follow-up (experiments/P04_FOLLOWUP_PLAN.md) and confirm nothing."
 }

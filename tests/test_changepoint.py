@@ -172,5 +172,6 @@ def test_committed_fez_reanalysis_reproduces_from_the_recorded_pilot():
     assert [s["key"] for s in changed] == ["108:p(0|1)"]
     assert changed[0]["located_changes"] == [5, 7]
     assert analysis["summary"]["forecasts_missed"] == 17
+    assert set(request) == {"spec", "sequences"}  # TRIAD rejects unknown fields
     assert len(request["sequences"]) == 10
     assert {len(s["frames"]) for s in request["sequences"]} == {11}

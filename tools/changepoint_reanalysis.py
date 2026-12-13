@@ -164,10 +164,10 @@ def build(results: Path = RESULTS) -> tuple[dict, dict]:
         "forecasts": forecasts,
     }
     request = cp.triad_request(forecasts, **TRIAD_SPEC)
-    request["provenance"] = {
-        "producer": "quantum-noise-profiler tools/changepoint_reanalysis.py",
-        "source_run_id": entry["run_id"],
-        "source_run_entry_sha256": digest,
+    # TRIAD's request format rejects unknown fields, so provenance lives here, beside the request's hash.
+    analysis_doc["triad_request"] = {
+        "path": REQUEST.relative_to(ROOT).as_posix(),
+        "sha256": hashlib.sha256(_dump(request).encode()).hexdigest(),
         "independence_caveat": (
             "The ten series were measured in parallel on one device over the same two hours. TRIAD treats "
             "each as an independent sequence; that assumption is doubtful here, so no certificate from this "
