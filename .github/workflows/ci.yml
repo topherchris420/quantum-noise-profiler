@@ -13,8 +13,8 @@ jobs:
   lint:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with: {python-version: "3.12"}
       - run: pip install "ruff==0.16.8"
       - run: ruff check src tests experiments tools examples
@@ -23,8 +23,8 @@ jobs:
   typecheck:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with: {python-version: "3.12"}
       - run: pip install -e ".[dev]"
       - run: mypy
@@ -38,8 +38,8 @@ jobs:
         os: [ubuntu-latest, macos-latest, windows-latest]
         python: ["3.10", "3.11", "3.12", "3.13"]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with: {python-version: "${{ matrix.python }}"}
       - run: pip install -e ".[dev]"
       - name: unit, numerical-regression, adapter and integration tests (Qiskit + Cirq)
@@ -49,8 +49,8 @@ jobs:
     # oldest versions allowed by pyproject.toml, to catch dependency drift
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with: {python-version: "3.10"}
       - run: pip install uv
       - run: uv pip install --system --resolution lowest-direct --build-constraints .github/constraints/min-deps-build.txt -e ".[dev]"
@@ -60,8 +60,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with: {python-version: "3.12"}
       - run: pip install build twine
       - run: python -m build
@@ -82,15 +82,15 @@ jobs:
           cd /tmp
           /tmp/clean/bin/qnp demo > qnp-demo.json
           /tmp/clean/bin/qnp report --results-dir "$GITHUB_WORKSPACE/results" --output qnp-evidence.html
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with: {name: dist, path: dist/}
 
   experiment-smoke:
     # deterministic, tiny runs of the full v0.2 pipeline; never evidence
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with: {python-version: "3.12"}
       - run: pip install -e ".[dev]"
       - run: echo "QNP_RESULTS_DIR=$RUNNER_TEMP/smoke" >> "$GITHUB_ENV"
@@ -112,9 +112,9 @@ jobs:
     # recorded evidence: hashes, recomputation of every summary, schema and provenance
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: {fetch-depth: 0}
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with: {python-version: "3.12"}
       - run: pip install -e ".[dev]"
       - run: python tools/verify_results.py
