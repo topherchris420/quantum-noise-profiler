@@ -1,0 +1,518 @@
+{
+  "provenance": {
+    "independence_caveat": "The ten series were measured in parallel on one device over the same two hours. TRIAD treats each as an independent sequence; that assumption is doubtful here, so no certificate from this request supports a deployment claim.",
+    "producer": "quantum-noise-profiler tools/changepoint_reanalysis.py",
+    "source_run_entry_sha256": "7c3750bd89e12e17b39bc0c94abfba8a49b3003bc14312b69820d82e7d0e48d1",
+    "source_run_id": "V03_P_pilot-20261013T234830-220ff3"
+  },
+  "sequences": [
+    {
+      "frames": [
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 0.004797439760957595
+        },
+        {
+          "incorrect": false,
+          "score": 0.0033150244690981143
+        },
+        {
+          "incorrect": false,
+          "score": 0.00306424917643704
+        },
+        {
+          "incorrect": true,
+          "score": 0.0041376542366168105
+        },
+        {
+          "incorrect": false,
+          "score": 0.9999999999411228
+        },
+        {
+          "incorrect": true,
+          "score": 0.9999999992008247
+        },
+        {
+          "incorrect": false,
+          "score": 0.9862556875454774
+        },
+        {
+          "incorrect": false,
+          "score": 0.9999998511949789
+        },
+        {
+          "incorrect": false,
+          "score": 0.004792152417995322
+        }
+      ],
+      "id": "ibm_fez:108:p(0|1)"
+    },
+    {
+      "frames": [
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": true,
+          "score": 0.01780445123692049
+        },
+        {
+          "incorrect": false,
+          "score": 0.33968840599523986
+        },
+        {
+          "incorrect": false,
+          "score": 0.18421917802488355
+        },
+        {
+          "incorrect": false,
+          "score": 0.006208649071814299
+        },
+        {
+          "incorrect": false,
+          "score": 0.004866643433699577
+        },
+        {
+          "incorrect": false,
+          "score": 0.010773479650860129
+        },
+        {
+          "incorrect": true,
+          "score": 0.00401962630147486
+        },
+        {
+          "incorrect": false,
+          "score": 0.16564989897164475
+        },
+        {
+          "incorrect": false,
+          "score": 0.03507300943070815
+        }
+      ],
+      "id": "ibm_fez:108:p(1|0)"
+    },
+    {
+      "frames": [
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 0.004763815991827534
+        },
+        {
+          "incorrect": false,
+          "score": 0.009411919344157735
+        },
+        {
+          "incorrect": false,
+          "score": 0.0037491276617221654
+        },
+        {
+          "incorrect": true,
+          "score": 0.003180860770394616
+        },
+        {
+          "incorrect": false,
+          "score": 0.015086250478188576
+        },
+        {
+          "incorrect": true,
+          "score": 0.004793154315711423
+        },
+        {
+          "incorrect": true,
+          "score": 0.012328157266597957
+        },
+        {
+          "incorrect": true,
+          "score": 0.01117076431050493
+        },
+        {
+          "incorrect": false,
+          "score": 0.5617612377605629
+        }
+      ],
+      "id": "ibm_fez:127:p(0|1)"
+    },
+    {
+      "frames": [
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 0.003450871545358564
+        },
+        {
+          "incorrect": false,
+          "score": 0.0030205000372093157
+        },
+        {
+          "incorrect": false,
+          "score": 0.0030681641629969813
+        },
+        {
+          "incorrect": false,
+          "score": 0.005524528870107765
+        },
+        {
+          "incorrect": false,
+          "score": 0.0033883268157086288
+        },
+        {
+          "incorrect": false,
+          "score": 0.0040352378612873874
+        },
+        {
+          "incorrect": false,
+          "score": 0.0027376319007351027
+        },
+        {
+          "incorrect": false,
+          "score": 0.006659233006956854
+        },
+        {
+          "incorrect": false,
+          "score": 0.003277638045496076
+        }
+      ],
+      "id": "ibm_fez:127:p(1|0)"
+    },
+    {
+      "frames": [
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 0.005027540075519004
+        },
+        {
+          "incorrect": false,
+          "score": 0.007984008186489438
+        },
+        {
+          "incorrect": true,
+          "score": 0.0038140906109236845
+        },
+        {
+          "incorrect": false,
+          "score": 0.009465157033930992
+        },
+        {
+          "incorrect": false,
+          "score": 0.015500323866140569
+        },
+        {
+          "incorrect": true,
+          "score": 0.010055475751246327
+        },
+        {
+          "incorrect": false,
+          "score": 0.14989005135729908
+        },
+        {
+          "incorrect": true,
+          "score": 0.014807150221189445
+        },
+        {
+          "incorrect": false,
+          "score": 0.028211408943263398
+        }
+      ],
+      "id": "ibm_fez:54:p(0|1)"
+    },
+    {
+      "frames": [
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 0.006944737889693512
+        },
+        {
+          "incorrect": false,
+          "score": 0.010026969661507084
+        },
+        {
+          "incorrect": false,
+          "score": 0.003343196997968391
+        },
+        {
+          "incorrect": false,
+          "score": 0.0029121735047153655
+        },
+        {
+          "incorrect": false,
+          "score": 0.003794227591844794
+        },
+        {
+          "incorrect": false,
+          "score": 0.006602546163988103
+        },
+        {
+          "incorrect": false,
+          "score": 0.0032961239238784882
+        },
+        {
+          "incorrect": false,
+          "score": 0.004317499397588411
+        },
+        {
+          "incorrect": false,
+          "score": 0.01384600816845822
+        }
+      ],
+      "id": "ibm_fez:54:p(1|0)"
+    },
+    {
+      "frames": [
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 0.008830839695173495
+        },
+        {
+          "incorrect": true,
+          "score": 0.005808627705141337
+        },
+        {
+          "incorrect": false,
+          "score": 0.09459947790639622
+        },
+        {
+          "incorrect": false,
+          "score": 0.0060059162000088255
+        },
+        {
+          "incorrect": false,
+          "score": 0.0032772337707207763
+        },
+        {
+          "incorrect": false,
+          "score": 0.0036597999817722946
+        },
+        {
+          "incorrect": false,
+          "score": 0.009381904927442723
+        },
+        {
+          "incorrect": false,
+          "score": 0.006536547894996608
+        },
+        {
+          "incorrect": true,
+          "score": 0.005254414568711363
+        }
+      ],
+      "id": "ibm_fez:59:p(0|1)"
+    },
+    {
+      "frames": [
+        {
+          "incorrect": true,
+          "score": 1.0
+        },
+        {
+          "incorrect": true,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 0.3227740945554839
+        },
+        {
+          "incorrect": false,
+          "score": 0.08578966233273722
+        },
+        {
+          "incorrect": false,
+          "score": 0.005137591297725815
+        },
+        {
+          "incorrect": false,
+          "score": 0.00461548118625075
+        },
+        {
+          "incorrect": false,
+          "score": 0.005493197539165343
+        },
+        {
+          "incorrect": false,
+          "score": 0.0038129400831405725
+        },
+        {
+          "incorrect": false,
+          "score": 0.0030789024011963215
+        },
+        {
+          "incorrect": false,
+          "score": 0.008895841253975906
+        },
+        {
+          "incorrect": false,
+          "score": 0.007258034464880915
+        }
+      ],
+      "id": "ibm_fez:59:p(1|0)"
+    },
+    {
+      "frames": [
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 0.0035324312652621984
+        },
+        {
+          "incorrect": false,
+          "score": 0.0030701842712505664
+        },
+        {
+          "incorrect": false,
+          "score": 0.003162001831410811
+        },
+        {
+          "incorrect": false,
+          "score": 0.002899304462288917
+        },
+        {
+          "incorrect": false,
+          "score": 0.0027877087558243908
+        },
+        {
+          "incorrect": false,
+          "score": 0.002776680545732632
+        },
+        {
+          "incorrect": false,
+          "score": 0.0035240433061102037
+        },
+        {
+          "incorrect": false,
+          "score": 0.004132906172076345
+        },
+        {
+          "incorrect": false,
+          "score": 0.002804930792542281
+        }
+      ],
+      "id": "ibm_fez:87:p(0|1)"
+    },
+    {
+      "frames": [
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 0.00515736530210232
+        },
+        {
+          "incorrect": false,
+          "score": 0.011980230290886792
+        },
+        {
+          "incorrect": false,
+          "score": 0.0038005832625676926
+        },
+        {
+          "incorrect": true,
+          "score": 0.002765295571752028
+        },
+        {
+          "incorrect": false,
+          "score": 0.7547954200638227
+        },
+        {
+          "incorrect": false,
+          "score": 0.8336169070119003
+        },
+        {
+          "incorrect": false,
+          "score": 0.00759671077665494
+        },
+        {
+          "incorrect": false,
+          "score": 0.008267089761694208
+        },
+        {
+          "incorrect": true,
+          "score": 0.007231893481143216
+        }
+      ],
+      "id": "ibm_fez:87:p(1|0)"
+    }
+  ],
+  "spec": {
+    "candidate_thresholds": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "delta": 0.05,
+    "maximum_accepted_error_rate": 0.15,
+    "method_id": "qnp.changepoint-forecast.v1:h=0.1:interval=0.90:score=instability(3)",
+    "minimum_coverage": 0.5
+  }
+}

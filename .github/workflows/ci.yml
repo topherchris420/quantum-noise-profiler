@@ -119,3 +119,4 @@ jobs:
       - run: pip install -e ".[dev]"
       - run: python tools/verify_results.py
       - run: python tools/check_provenance.py
+      - run: python tools/changepoint_reanalysis.py --check
