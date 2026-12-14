@@ -12,39 +12,39 @@
         },
         {
           "incorrect": false,
-          "score": 0.004797439760957595
+          "score": 0.004797
         },
         {
           "incorrect": false,
-          "score": 0.0033150244690981143
+          "score": 0.003315
         },
         {
           "incorrect": false,
-          "score": 0.00306424917643704
+          "score": 0.003064
         },
         {
           "incorrect": true,
-          "score": 0.0041376542366168105
+          "score": 0.004138
         },
         {
           "incorrect": false,
-          "score": 0.9999999999411228
+          "score": 1.0
         },
         {
           "incorrect": true,
-          "score": 0.9999999992008247
+          "score": 1.0
         },
         {
           "incorrect": false,
-          "score": 0.9862556875454774
+          "score": 0.986256
         },
         {
           "incorrect": false,
-          "score": 0.9999998511949789
+          "score": 1.0
         },
         {
           "incorrect": false,
-          "score": 0.004792152417995322
+          "score": 0.004792
         }
       ],
       "id": "ibm_fez:108:p(0|1)"
@@ -61,39 +61,39 @@
         },
         {
           "incorrect": true,
-          "score": 0.01780445123692049
+          "score": 0.017804
         },
         {
           "incorrect": false,
-          "score": 0.33968840599523986
+          "score": 0.339688
         },
         {
           "incorrect": false,
-          "score": 0.18421917802488355
+          "score": 0.184219
         },
         {
           "incorrect": false,
-          "score": 0.006208649071814299
+          "score": 0.006209
         },
         {
           "incorrect": false,
-          "score": 0.004866643433699577
+          "score": 0.004867
         },
         {
           "incorrect": false,
-          "score": 0.010773479650860129
+          "score": 0.010773
         },
         {
           "incorrect": true,
-          "score": 0.00401962630147486
+          "score": 0.00402
         },
         {
           "incorrect": false,
-          "score": 0.16564989897164475
+          "score": 0.16565
         },
         {
           "incorrect": false,
-          "score": 0.03507300943070815
+          "score": 0.035073
         }
       ],
       "id": "ibm_fez:108:p(1|0)"
@@ -110,39 +110,39 @@
         },
         {
           "incorrect": false,
-          "score": 0.004763815991827534
+          "score": 0.004764
         },
         {
           "incorrect": false,
-          "score": 0.009411919344157735
+          "score": 0.009412
         },
         {
           "incorrect": false,
-          "score": 0.0037491276617221654
+          "score": 0.003749
         },
         {
           "incorrect": true,
-          "score": 0.003180860770394616
+          "score": 0.003181
         },
         {
           "incorrect": false,
-          "score": 0.015086250478188576
+          "score": 0.015086
         },
         {
           "incorrect": true,
-          "score": 0.004793154315711423
+          "score": 0.004793
         },
         {
           "incorrect": true,
-          "score": 0.012328157266597957
+          "score": 0.012328
         },
         {
           "incorrect": true,
-          "score": 0.01117076431050493
+          "score": 0.011171
         },
         {
           "incorrect": false,
-          "score": 0.5617612377605629
+          "score": 0.561761
         }
       ],
       "id": "ibm_fez:127:p(0|1)"
@@ -159,39 +159,39 @@
         },
         {
           "incorrect": false,
-          "score": 0.003450871545358564
+          "score": 0.003451
         },
         {
           "incorrect": false,
-          "score": 0.0030205000372093157
+          "score": 0.003021
         },
         {
           "incorrect": false,
-          "score": 0.0030681641629969813
+          "score": 0.003068
         },
         {
           "incorrect": false,
-          "score": 0.005524528870107765
+          "score": 0.005525
         },
         {
           "incorrect": false,
-          "score": 0.0033883268157086288
+          "score": 0.003388
         },
         {
           "incorrect": false,
-          "score": 0.0040352378612873874
+          "score": 0.004035
         },
         {
           "incorrect": false,
-          "score": 0.0027376319007351027
+          "score": 0.002738
         },
         {
           "incorrect": false,
-          "score": 0.006659233006956854
+          "score": 0.006659
         },
         {
           "incorrect": false,
-          "score": 0.003277638045496076
+          "score": 0.003278
         }
       ],
       "id": "ibm_fez:127:p(1|0)"
@@ -208,39 +208,39 @@
         },
         {
           "incorrect": false,
-          "score": 0.005027540075519004
+          "score": 0.005028
         },
         {
           "incorrect": false,
-          "score": 0.007984008186489438
+          "score": 0.007984
         },
         {
           "incorrect": true,
-          "score": 0.0038140906109236845
+          "score": 0.003814
         },
         {
           "incorrect": false,
-          "score": 0.009465157033930992
+          "score": 0.009465
         },
         {
           "incorrect": false,
-          "score": 0.015500323866140569
+          "score": 0.0155
         },
         {
           "incorrect": true,
-          "score": 0.010055475751246327
+          "score": 0.010055
         },
         {
           "incorrect": false,
-          "score": 0.14989005135729908
+          "score": 0.14989
         },
         {
           "incorrect": true,
-          "score": 0.014807150221189445
+          "score": 0.014807
         },
         {
           "incorrect": false,
-          "score": 0.028211408943263398
+          "score": 0.028211
         }
       ],
       "id": "ibm_fez:54:p(0|1)"
@@ -257,39 +257,39 @@
         },
         {
           "incorrect": false,
-          "score": 0.006944737889693512
+          "score": 0.006945
         },
         {
           "incorrect": false,
-          "score": 0.010026969661507084
+          "score": 0.010027
         },
         {
           "incorrect": false,
-          "score": 0.003343196997968391
+          "score": 0.003343
         },
         {
           "incorrect": false,
-          "score": 0.0029121735047153655
+          "score": 0.002912
         },
         {
           "incorrect": false,
-          "score": 0.003794227591844794
+          "score": 0.003794
         },
         {
           "incorrect": false,
-          "score": 0.006602546163988103
+          "score": 0.006603
         },
         {
           "incorrect": false,
-          "score": 0.0032961239238784882
+          "score": 0.003296
         },
         {
           "incorrect": false,
-          "score": 0.004317499397588411
+          "score": 0.004317
         },
         {
           "incorrect": false,
-          "score": 0.01384600816845822
+          "score": 0.013846
         }
       ],
       "id": "ibm_fez:54:p(1|0)"
@@ -306,39 +306,39 @@
         },
         {
           "incorrect": false,
-          "score": 0.008830839695173495
+          "score": 0.008831
         },
         {
           "incorrect": true,
-          "score": 0.005808627705141337
+          "score": 0.005809
         },
         {
           "incorrect": false,
-          "score": 0.09459947790639622
+          "score": 0.094599
         },
         {
           "incorrect": false,
-          "score": 0.0060059162000088255
+          "score": 0.006006
         },
         {
           "incorrect": false,
-          "score": 0.0032772337707207763
+          "score": 0.003277
         },
         {
           "incorrect": false,
-          "score": 0.0036597999817722946
+          "score": 0.00366
         },
         {
           "incorrect": false,
-          "score": 0.009381904927442723
+          "score": 0.009382
         },
         {
           "incorrect": false,
-          "score": 0.006536547894996608
+          "score": 0.006537
         },
         {
           "incorrect": true,
-          "score": 0.005254414568711363
+          "score": 0.005254
         }
       ],
       "id": "ibm_fez:59:p(0|1)"
@@ -355,39 +355,39 @@
         },
         {
           "incorrect": false,
-          "score": 0.3227740945554839
+          "score": 0.322774
         },
         {
           "incorrect": false,
-          "score": 0.08578966233273722
+          "score": 0.08579
         },
         {
           "incorrect": false,
-          "score": 0.005137591297725815
+          "score": 0.005138
         },
         {
           "incorrect": false,
-          "score": 0.00461548118625075
+          "score": 0.004615
         },
         {
           "incorrect": false,
-          "score": 0.005493197539165343
+          "score": 0.005493
         },
         {
           "incorrect": false,
-          "score": 0.0038129400831405725
+          "score": 0.003813
         },
         {
           "incorrect": false,
-          "score": 0.0030789024011963215
+          "score": 0.003079
         },
         {
           "incorrect": false,
-          "score": 0.008895841253975906
+          "score": 0.008896
         },
         {
           "incorrect": false,
-          "score": 0.007258034464880915
+          "score": 0.007258
         }
       ],
       "id": "ibm_fez:59:p(1|0)"
@@ -404,39 +404,39 @@
         },
         {
           "incorrect": false,
-          "score": 0.0035324312652621984
+          "score": 0.003532
         },
         {
           "incorrect": false,
-          "score": 0.0030701842712505664
+          "score": 0.00307
         },
         {
           "incorrect": false,
-          "score": 0.003162001831410811
+          "score": 0.003162
         },
         {
           "incorrect": false,
-          "score": 0.002899304462288917
+          "score": 0.002899
         },
         {
           "incorrect": false,
-          "score": 0.0027877087558243908
+          "score": 0.002788
         },
         {
           "incorrect": false,
-          "score": 0.002776680545732632
+          "score": 0.002777
         },
         {
           "incorrect": false,
-          "score": 0.0035240433061102037
+          "score": 0.003524
         },
         {
           "incorrect": false,
-          "score": 0.004132906172076345
+          "score": 0.004133
         },
         {
           "incorrect": false,
-          "score": 0.002804930792542281
+          "score": 0.002805
         }
       ],
       "id": "ibm_fez:87:p(0|1)"
@@ -453,39 +453,39 @@
         },
         {
           "incorrect": false,
-          "score": 0.00515736530210232
+          "score": 0.005157
         },
         {
           "incorrect": false,
-          "score": 0.011980230290886792
+          "score": 0.01198
         },
         {
           "incorrect": false,
-          "score": 0.0038005832625676926
+          "score": 0.003801
         },
         {
           "incorrect": true,
-          "score": 0.002765295571752028
+          "score": 0.002765
         },
         {
           "incorrect": false,
-          "score": 0.7547954200638227
+          "score": 0.754795
         },
         {
           "incorrect": false,
-          "score": 0.8336169070119003
+          "score": 0.833617
         },
         {
           "incorrect": false,
-          "score": 0.00759671077665494
+          "score": 0.007597
         },
         {
           "incorrect": false,
-          "score": 0.008267089761694208
+          "score": 0.008267
         },
         {
           "incorrect": true,
-          "score": 0.007231893481143216
+          "score": 0.007232
         }
       ],
       "id": "ibm_fez:87:p(1|0)"

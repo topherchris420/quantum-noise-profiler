@@ -78,6 +78,10 @@ The same forecasts are written as a TRIAD `certify-abstention` request in
 accepted, δ = 0.05. With these numbers we expect TRIAD to refuse a certificate, and that refusal is the
 point: an independent instrument should catch QNP's overconfidence instead of QNP grading itself.
 
+Scores in the request are rounded to six decimal places. Math libraries on Linux, macOS and Windows
+differ in the last digits of the same calculation, and rounding keeps the request byte-identical on all
+three so its hash can be cited. `--check` compares the analysis file numerically, to a relative 1e-9.
+
 ## Limits
 
 - **Post hoc.** Model, priors, thresholds and the forecast score were all chosen after the pilot was

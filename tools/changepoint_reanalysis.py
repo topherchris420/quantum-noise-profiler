@@ -11,7 +11,7 @@ EXPLORATORY: the pilot's batches have been seen and analysed before, so nothing 
 No quantum jobs are submitted and ``results/`` is never written.
 
     python tools/changepoint_reanalysis.py           # write both files
-    python tools/changepoint_reanalysis.py --check   # recompute and require byte-identical files
+    python tools/changepoint_reanalysis.py --check   # recompute; the TRIAD request byte-identical, the analysis to 1e-9
 
 Standard library only: the model module is loaded from its source file, so this runs with plain Python.
 """
@@ -22,6 +22,7 @@ import argparse
 import hashlib
 import importlib.util
 import json
+import math
 import sys
 from pathlib import Path
 from typing import Any
@@ -181,6 +182,18 @@ def _dump(doc: dict) -> str:
     return json.dumps(doc, indent=2, sort_keys=True, allow_nan=False) + "\n"
 
 
+def _same(a: Any, b: Any) -> bool:
+    """Equal up to last-digit floating-point differences between platforms' math libraries."""
+    if isinstance(a, float) or isinstance(b, float):
+        both_numbers = all(isinstance(x, (int, float)) and not isinstance(x, bool) for x in (a, b))
+        return both_numbers and math.isclose(a, b, rel_tol=1e-9, abs_tol=1e-12)
+    if isinstance(a, dict) and isinstance(b, dict):
+        return a.keys() == b.keys() and all(_same(a[k], b[k]) for k in a)
+    if isinstance(a, list) and isinstance(b, list):
+        return len(a) == len(b) and all(_same(x, y) for x, y in zip(a, b, strict=True))
+    return type(a) is type(b) and a == b
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--check", action="store_true", help="recompute and compare with the committed files")
@@ -189,7 +202,18 @@ def main(argv: list[str] | None = None) -> int:
     analysis, request = build(args.results_dir)
     pairs = ((ANALYSIS, _dump(analysis)), (REQUEST, _dump(request)))
     if args.check:
-        stale = [p.relative_to(ROOT).as_posix() for p, text in pairs if not p.exists() or p.read_text() != text]
+        # The TRIAD request is cited by hash, so it must match byte for byte; its scores are rounded so it
+        # does on every platform. The analysis is compared numerically.
+        stale = [
+            p.relative_to(ROOT).as_posix()
+            for p, text in pairs
+            if not p.exists()
+            or (
+                p.read_text(encoding="utf-8") != text
+                if p == REQUEST
+                else not _same(json.loads(p.read_text(encoding="utf-8")), json.loads(text))
+            )
+        ]
         if stale:
             print("changepoint reanalysis differs from the committed files: " + ", ".join(stale), file=sys.stderr)
             return 1

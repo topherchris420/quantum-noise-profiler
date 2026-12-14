@@ -380,6 +380,7 @@ def triad_request(
     minimum_coverage: float,
     delta: float,
     candidate_thresholds: list[float],
+    score_decimals: int = 6,
 ) -> dict[str, Any]:
     """Build TRIAD's ``certify-abstention`` input from scored forecasts.
 
@@ -387,6 +388,9 @@ def triad_request(
     is safer) and ``incorrect`` is whether the observed batch fell outside the forecast interval. TRIAD
     treats sequences as independent; series measured in parallel on one device are probably not, which
     the caller must state wherever the result is reported.
+
+    Scores are rounded to ``score_decimals`` places. Floating-point libraries differ in their last
+    digits across platforms; rounding keeps the request byte-identical, so its hash can be cited.
     """
     lengths = {len(v) for v in forecasts.values()}
     if not forecasts or len(lengths) != 1 or 0 in lengths:
@@ -405,7 +409,9 @@ def triad_request(
         "sequences": [
             {
                 "id": key,
-                "frames": [{"score": f["instability"], "incorrect": bool(f["missed"])} for f in rows],
+                "frames": [
+                    {"score": round(f["instability"], score_decimals), "incorrect": bool(f["missed"])} for f in rows
+                ],
             }
             for key, rows in forecasts.items()
         ],

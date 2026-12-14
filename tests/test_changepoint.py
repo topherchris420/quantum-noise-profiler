@@ -135,7 +135,7 @@ def test_forecast_series_scores_every_batch_and_builds_a_triad_request():
         candidate_thresholds=[0.5, 1.0],
     )
     assert [len(s["frames"]) for s in request["sequences"]] == [9, 9]
-    assert request["sequences"][0]["frames"][5] == {"score": a[5]["instability"], "incorrect": True}
+    assert request["sequences"][0]["frames"][5] == {"score": round(a[5]["instability"], 6), "incorrect": True}
 
 
 def test_triad_request_rejects_ragged_or_unordered_input():
