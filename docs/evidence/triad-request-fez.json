@@ -1,0 +1,512 @@
+{
+  "sequences": [
+    {
+      "frames": [
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 0.004797
+        },
+        {
+          "incorrect": false,
+          "score": 0.003315
+        },
+        {
+          "incorrect": false,
+          "score": 0.003064
+        },
+        {
+          "incorrect": true,
+          "score": 0.004138
+        },
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": true,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 0.986256
+        },
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 0.004792
+        }
+      ],
+      "id": "ibm_fez:108:p(0|1)"
+    },
+    {
+      "frames": [
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": true,
+          "score": 0.017804
+        },
+        {
+          "incorrect": false,
+          "score": 0.339688
+        },
+        {
+          "incorrect": false,
+          "score": 0.184219
+        },
+        {
+          "incorrect": false,
+          "score": 0.006209
+        },
+        {
+          "incorrect": false,
+          "score": 0.004867
+        },
+        {
+          "incorrect": false,
+          "score": 0.010773
+        },
+        {
+          "incorrect": true,
+          "score": 0.00402
+        },
+        {
+          "incorrect": false,
+          "score": 0.16565
+        },
+        {
+          "incorrect": false,
+          "score": 0.035073
+        }
+      ],
+      "id": "ibm_fez:108:p(1|0)"
+    },
+    {
+      "frames": [
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 0.004764
+        },
+        {
+          "incorrect": false,
+          "score": 0.009412
+        },
+        {
+          "incorrect": false,
+          "score": 0.003749
+        },
+        {
+          "incorrect": true,
+          "score": 0.003181
+        },
+        {
+          "incorrect": false,
+          "score": 0.015086
+        },
+        {
+          "incorrect": true,
+          "score": 0.004793
+        },
+        {
+          "incorrect": true,
+          "score": 0.012328
+        },
+        {
+          "incorrect": true,
+          "score": 0.011171
+        },
+        {
+          "incorrect": false,
+          "score": 0.561761
+        }
+      ],
+      "id": "ibm_fez:127:p(0|1)"
+    },
+    {
+      "frames": [
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 0.003451
+        },
+        {
+          "incorrect": false,
+          "score": 0.003021
+        },
+        {
+          "incorrect": false,
+          "score": 0.003068
+        },
+        {
+          "incorrect": false,
+          "score": 0.005525
+        },
+        {
+          "incorrect": false,
+          "score": 0.003388
+        },
+        {
+          "incorrect": false,
+          "score": 0.004035
+        },
+        {
+          "incorrect": false,
+          "score": 0.002738
+        },
+        {
+          "incorrect": false,
+          "score": 0.006659
+        },
+        {
+          "incorrect": false,
+          "score": 0.003278
+        }
+      ],
+      "id": "ibm_fez:127:p(1|0)"
+    },
+    {
+      "frames": [
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 0.005028
+        },
+        {
+          "incorrect": false,
+          "score": 0.007984
+        },
+        {
+          "incorrect": true,
+          "score": 0.003814
+        },
+        {
+          "incorrect": false,
+          "score": 0.009465
+        },
+        {
+          "incorrect": false,
+          "score": 0.0155
+        },
+        {
+          "incorrect": true,
+          "score": 0.010055
+        },
+        {
+          "incorrect": false,
+          "score": 0.14989
+        },
+        {
+          "incorrect": true,
+          "score": 0.014807
+        },
+        {
+          "incorrect": false,
+          "score": 0.028211
+        }
+      ],
+      "id": "ibm_fez:54:p(0|1)"
+    },
+    {
+      "frames": [
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 0.006945
+        },
+        {
+          "incorrect": false,
+          "score": 0.010027
+        },
+        {
+          "incorrect": false,
+          "score": 0.003343
+        },
+        {
+          "incorrect": false,
+          "score": 0.002912
+        },
+        {
+          "incorrect": false,
+          "score": 0.003794
+        },
+        {
+          "incorrect": false,
+          "score": 0.006603
+        },
+        {
+          "incorrect": false,
+          "score": 0.003296
+        },
+        {
+          "incorrect": false,
+          "score": 0.004317
+        },
+        {
+          "incorrect": false,
+          "score": 0.013846
+        }
+      ],
+      "id": "ibm_fez:54:p(1|0)"
+    },
+    {
+      "frames": [
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 0.008831
+        },
+        {
+          "incorrect": true,
+          "score": 0.005809
+        },
+        {
+          "incorrect": false,
+          "score": 0.094599
+        },
+        {
+          "incorrect": false,
+          "score": 0.006006
+        },
+        {
+          "incorrect": false,
+          "score": 0.003277
+        },
+        {
+          "incorrect": false,
+          "score": 0.00366
+        },
+        {
+          "incorrect": false,
+          "score": 0.009382
+        },
+        {
+          "incorrect": false,
+          "score": 0.006537
+        },
+        {
+          "incorrect": true,
+          "score": 0.005254
+        }
+      ],
+      "id": "ibm_fez:59:p(0|1)"
+    },
+    {
+      "frames": [
+        {
+          "incorrect": true,
+          "score": 1.0
+        },
+        {
+          "incorrect": true,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 0.322774
+        },
+        {
+          "incorrect": false,
+          "score": 0.08579
+        },
+        {
+          "incorrect": false,
+          "score": 0.005138
+        },
+        {
+          "incorrect": false,
+          "score": 0.004615
+        },
+        {
+          "incorrect": false,
+          "score": 0.005493
+        },
+        {
+          "incorrect": false,
+          "score": 0.003813
+        },
+        {
+          "incorrect": false,
+          "score": 0.003079
+        },
+        {
+          "incorrect": false,
+          "score": 0.008896
+        },
+        {
+          "incorrect": false,
+          "score": 0.007258
+        }
+      ],
+      "id": "ibm_fez:59:p(1|0)"
+    },
+    {
+      "frames": [
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 0.003532
+        },
+        {
+          "incorrect": false,
+          "score": 0.00307
+        },
+        {
+          "incorrect": false,
+          "score": 0.003162
+        },
+        {
+          "incorrect": false,
+          "score": 0.002899
+        },
+        {
+          "incorrect": false,
+          "score": 0.002788
+        },
+        {
+          "incorrect": false,
+          "score": 0.002777
+        },
+        {
+          "incorrect": false,
+          "score": 0.003524
+        },
+        {
+          "incorrect": false,
+          "score": 0.004133
+        },
+        {
+          "incorrect": false,
+          "score": 0.002805
+        }
+      ],
+      "id": "ibm_fez:87:p(0|1)"
+    },
+    {
+      "frames": [
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 1.0
+        },
+        {
+          "incorrect": false,
+          "score": 0.005157
+        },
+        {
+          "incorrect": false,
+          "score": 0.01198
+        },
+        {
+          "incorrect": false,
+          "score": 0.003801
+        },
+        {
+          "incorrect": true,
+          "score": 0.002765
+        },
+        {
+          "incorrect": false,
+          "score": 0.754795
+        },
+        {
+          "incorrect": false,
+          "score": 0.833617
+        },
+        {
+          "incorrect": false,
+          "score": 0.007597
+        },
+        {
+          "incorrect": false,
+          "score": 0.008267
+        },
+        {
+          "incorrect": true,
+          "score": 0.007232
+        }
+      ],
+      "id": "ibm_fez:87:p(1|0)"
+    }
+  ],
+  "spec": {
+    "candidate_thresholds": [
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "delta": 0.05,
+    "maximum_accepted_error_rate": 0.15,
+    "method_id": "qnp.changepoint-forecast.v1:h=0.1:interval=0.90:score=instability(3)",
+    "minimum_coverage": 0.5
+  }
+}

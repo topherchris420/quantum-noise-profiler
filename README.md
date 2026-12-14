@@ -246,6 +246,7 @@ python -m pip install -e ".[dev]"
 python tools/verify_results.py       # hashes + all summaries recomputed from raw data
 python tools/check_provenance.py     # schema, source record and preregistered seed blocks
 python tools/pilot_diagnostics.py    # exploratory description of the recorded pilot
+python tools/changepoint_reanalysis.py --check  # exploratory: steady, jittery or changed?
 pytest -q
 ```
 
@@ -266,6 +267,7 @@ private per-job checkpoints.
 | [Research paper](paper/paper.md) | Definitions, hypotheses, methods, results and limitations |
 | [v0.3 tables](results/V03_TABLES.md) / [v0.2 tables](results/V02_TABLES.md) | Detailed recorded outcomes |
 | [Evidence explorer guide](docs/EVIDENCE_EXPLORER.md) | Offline workflow, exports, verification scope and troubleshooting |
+| [Change-point reanalysis](docs/CHANGEPOINT_REANALYSIS.md) | Exploratory: which pilot series jitter and which change, and a forecast check handed to TRIAD |
 | [Independent follow-up plan](experiments/P04_FOLLOWUP_PLAN.md) | Proposed development/holdout separation and conventional baselines; unexecuted |
 | [Framework investigation](docs/INVESTIGATION_V02.md) | Qiskit, Aer, Cirq, Stim and Runtime behavior, with REA evidence |
 | [Release notes](RELEASE_NOTES.md) | Method and tooling changes |

@@ -1,0 +1,2442 @@
+{
+  "evidence_kind": "exploratory_reanalysis_of_recorded_hardware_pilot",
+  "forecasts": {
+    "ibm_fez:108:p(0|1)": [
+      {
+        "batch": 1,
+        "history": 1,
+        "instability": 1.0,
+        "interval": [
+          27,
+          56
+        ],
+        "key": "108:p(0|1)",
+        "mean_errors": 40.48987753061734,
+        "missed": false,
+        "observed_errors": 37
+      },
+      {
+        "batch": 2,
+        "history": 2,
+        "instability": 1.0,
+        "interval": [
+          27,
+          52
+        ],
+        "key": "108:p(0|1)",
+        "mean_errors": 38.742528647342816,
+        "missed": false,
+        "observed_errors": 32
+      },
+      {
+        "batch": 3,
+        "history": 3,
+        "instability": 0.004797439760957595,
+        "interval": [
+          26,
+          48
+        ],
+        "key": "108:p(0|1)",
+        "mean_errors": 36.482811116033204,
+        "missed": false,
+        "observed_errors": 39
+      },
+      {
+        "batch": 4,
+        "history": 4,
+        "instability": 0.0033150244690981143,
+        "interval": [
+          26,
+          49
+        ],
+        "key": "108:p(0|1)",
+        "mean_errors": 37.12280530457162,
+        "missed": false,
+        "observed_errors": 39
+      },
+      {
+        "batch": 5,
+        "history": 5,
+        "instability": 0.00306424917643704,
+        "interval": [
+          27,
+          49
+        ],
+        "key": "108:p(0|1)",
+        "mean_errors": 37.501891728488296,
+        "missed": false,
+        "observed_errors": 44
+      },
+      {
+        "batch": 6,
+        "history": 6,
+        "instability": 0.0041376542366168105,
+        "interval": [
+          28,
+          50
+        ],
+        "key": "108:p(0|1)",
+        "mean_errors": 38.60477024415359,
+        "missed": true,
+        "observed_errors": 111
+      },
+      {
+        "batch": 7,
+        "history": 7,
+        "instability": 0.9999999999411228,
+        "interval": [
+          88,
+          136
+        ],
+        "key": "108:p(0|1)",
+        "mean_errors": 111.47212218506529,
+        "missed": false,
+        "observed_errors": 119
+      },
+      {
+        "batch": 8,
+        "history": 8,
+        "instability": 0.9999999992008247,
+        "interval": [
+          94,
+          137
+        ],
+        "key": "108:p(0|1)",
+        "mean_errors": 115.2452552434587,
+        "missed": true,
+        "observed_errors": 62
+      },
+      {
+        "batch": 9,
+        "history": 9,
+        "instability": 0.9862556875454774,
+        "interval": [
+          45,
+          83
+        ],
+        "key": "108:p(0|1)",
+        "mean_errors": 62.968358690416395,
+        "missed": false,
+        "observed_errors": 47
+      },
+      {
+        "batch": 10,
+        "history": 10,
+        "instability": 0.9999998511949789,
+        "interval": [
+          40,
+          70
+        ],
+        "key": "108:p(0|1)",
+        "mean_errors": 54.70178818602207,
+        "missed": false,
+        "observed_errors": 62
+      },
+      {
+        "batch": 11,
+        "history": 11,
+        "instability": 0.004792152417995322,
+        "interval": [
+          43,
+          72
+        ],
+        "key": "108:p(0|1)",
+        "mean_errors": 57.16878499461512,
+        "missed": false,
+        "observed_errors": 58
+      }
+    ],
+    "ibm_fez:108:p(1|0)": [
+      {
+        "batch": 1,
+        "history": 1,
+        "instability": 1.0,
+        "interval": [
+          7,
+          24
+        ],
+        "key": "108:p(1|0)",
+        "mean_errors": 14.496375906023495,
+        "missed": false,
+        "observed_errors": 9
+      },
+      {
+        "batch": 2,
+        "history": 2,
+        "instability": 1.0,
+        "interval": [
+          5,
+          19
+        ],
+        "key": "108:p(1|0)",
+        "mean_errors": 11.740873175051085,
+        "missed": false,
+        "observed_errors": 5
+      },
+      {
+        "batch": 3,
+        "history": 3,
+        "instability": 0.01780445123692049,
+        "interval": [
+          4,
+          16
+        ],
+        "key": "108:p(1|0)",
+        "mean_errors": 9.443327255501195,
+        "missed": true,
+        "observed_errors": 1
+      },
+      {
+        "batch": 4,
+        "history": 4,
+        "instability": 0.33968840599523986,
+        "interval": [
+          0,
+          12
+        ],
+        "key": "108:p(1|0)",
+        "mean_errors": 5.60632923124721,
+        "missed": false,
+        "observed_errors": 3
+      },
+      {
+        "batch": 5,
+        "history": 5,
+        "instability": 0.18421917802488355,
+        "interval": [
+          0,
+          10
+        ],
+        "key": "108:p(1|0)",
+        "mean_errors": 4.344157989299076,
+        "missed": false,
+        "observed_errors": 3
+      },
+      {
+        "batch": 6,
+        "history": 6,
+        "instability": 0.006208649071814299,
+        "interval": [
+          0,
+          8
+        ],
+        "key": "108:p(1|0)",
+        "mean_errors": 3.649275537905803,
+        "missed": false,
+        "observed_errors": 6
+      },
+      {
+        "batch": 7,
+        "history": 7,
+        "instability": 0.004866643433699577,
+        "interval": [
+          1,
+          9
+        ],
+        "key": "108:p(1|0)",
+        "mean_errors": 4.64884929434531,
+        "missed": false,
+        "observed_errors": 9
+      },
+      {
+        "batch": 8,
+        "history": 8,
+        "instability": 0.010773479650860129,
+        "interval": [
+          2,
+          11
+        ],
+        "key": "108:p(1|0)",
+        "mean_errors": 5.94708941251396,
+        "missed": false,
+        "observed_errors": 5
+      },
+      {
+        "batch": 9,
+        "history": 9,
+        "instability": 0.00401962630147486,
+        "interval": [
+          2,
+          10
+        ],
+        "key": "108:p(1|0)",
+        "mean_errors": 5.803590238647564,
+        "missed": true,
+        "observed_errors": 0
+      },
+      {
+        "batch": 10,
+        "history": 10,
+        "instability": 0.16564989897164475,
+        "interval": [
+          0,
+          9
+        ],
+        "key": "108:p(1|0)",
+        "mean_errors": 4.035149444382876,
+        "missed": false,
+        "observed_errors": 3
+      },
+      {
+        "batch": 11,
+        "history": 11,
+        "instability": 0.03507300943070815,
+        "interval": [
+          1,
+          8
+        ],
+        "key": "108:p(1|0)",
+        "mean_errors": 4.305556101232299,
+        "missed": false,
+        "observed_errors": 2
+      }
+    ],
+    "ibm_fez:127:p(0|1)": [
+      {
+        "batch": 1,
+        "history": 1,
+        "instability": 1.0,
+        "interval": [
+          38,
+          72
+        ],
+        "key": "127:p(0|1)",
+        "mean_errors": 54.486378405398646,
+        "missed": false,
+        "observed_errors": 40
+      },
+      {
+        "batch": 2,
+        "history": 2,
+        "instability": 1.0,
+        "interval": [
+          34,
+          62
+        ],
+        "key": "127:p(0|1)",
+        "mean_errors": 47.20576632131109,
+        "missed": false,
+        "observed_errors": 54
+      },
+      {
+        "batch": 3,
+        "history": 3,
+        "instability": 0.004763815991827534,
+        "interval": [
+          37,
+          63
+        ],
+        "key": "127:p(0|1)",
+        "mean_errors": 49.50244781290449,
+        "missed": false,
+        "observed_errors": 62
+      },
+      {
+        "batch": 4,
+        "history": 4,
+        "instability": 0.009411919344157735,
+        "interval": [
+          40,
+          66
+        ],
+        "key": "127:p(0|1)",
+        "mean_errors": 52.69474362480519,
+        "missed": false,
+        "observed_errors": 47
+      },
+      {
+        "batch": 5,
+        "history": 5,
+        "instability": 0.0037491276617221654,
+        "interval": [
+          39,
+          65
+        ],
+        "key": "127:p(0|1)",
+        "mean_errors": 51.5012707426618,
+        "missed": false,
+        "observed_errors": 57
+      },
+      {
+        "batch": 6,
+        "history": 6,
+        "instability": 0.003180860770394616,
+        "interval": [
+          40,
+          66
+        ],
+        "key": "127:p(0|1)",
+        "mean_errors": 52.43723003093384,
+        "missed": true,
+        "observed_errors": 37
+      },
+      {
+        "batch": 7,
+        "history": 7,
+        "instability": 0.015086250478188576,
+        "interval": [
+          38,
+          63
+        ],
+        "key": "127:p(0|1)",
+        "mean_errors": 50.031639939746746,
+        "missed": false,
+        "observed_errors": 60
+      },
+      {
+        "batch": 8,
+        "history": 8,
+        "instability": 0.004793154315711423,
+        "interval": [
+          39,
+          64
+        ],
+        "key": "127:p(0|1)",
+        "mean_errors": 51.4652481264863,
+        "missed": true,
+        "observed_errors": 37
+      },
+      {
+        "batch": 9,
+        "history": 9,
+        "instability": 0.012328157266597957,
+        "interval": [
+          38,
+          62
+        ],
+        "key": "127:p(0|1)",
+        "mean_errors": 49.67101342359312,
+        "missed": true,
+        "observed_errors": 65
+      },
+      {
+        "batch": 10,
+        "history": 10,
+        "instability": 0.01117076431050493,
+        "interval": [
+          39,
+          64
+        ],
+        "key": "127:p(0|1)",
+        "mean_errors": 51.494684935151554,
+        "missed": true,
+        "observed_errors": 78
+      },
+      {
+        "batch": 11,
+        "history": 11,
+        "instability": 0.5617612377605629,
+        "interval": [
+          45,
+          89
+        ],
+        "key": "127:p(0|1)",
+        "mean_errors": 64.9085612119955,
+        "missed": false,
+        "observed_errors": 73
+      }
+    ],
+    "ibm_fez:127:p(1|0)": [
+      {
+        "batch": 1,
+        "history": 1,
+        "instability": 1.0,
+        "interval": [
+          12,
+          34
+        ],
+        "key": "127:p(1|0)",
+        "mean_errors": 22.494376405898528,
+        "missed": false,
+        "observed_errors": 21
+      },
+      {
+        "batch": 2,
+        "history": 2,
+        "instability": 1.0,
+        "interval": [
+          13,
+          32
+        ],
+        "key": "127:p(1|0)",
+        "mean_errors": 21.746777349734305,
+        "missed": false,
+        "observed_errors": 21
+      },
+      {
+        "batch": 3,
+        "history": 3,
+        "instability": 0.003450871545358564,
+        "interval": [
+          13,
+          31
+        ],
+        "key": "127:p(1|0)",
+        "mean_errors": 21.497767369094422,
+        "missed": false,
+        "observed_errors": 21
+      },
+      {
+        "batch": 4,
+        "history": 4,
+        "instability": 0.0030205000372093157,
+        "interval": [
+          13,
+          30
+        ],
+        "key": "127:p(1|0)",
+        "mean_errors": 21.37334069836846,
+        "missed": false,
+        "observed_errors": 19
+      },
+      {
+        "batch": 5,
+        "history": 5,
+        "instability": 0.0030681641629969813,
+        "interval": [
+          13,
+          29
+        ],
+        "key": "127:p(1|0)",
+        "mean_errors": 20.894680725218375,
+        "missed": false,
+        "observed_errors": 15
+      },
+      {
+        "batch": 6,
+        "history": 6,
+        "instability": 0.005524528870107765,
+        "interval": [
+          12,
+          28
+        ],
+        "key": "127:p(1|0)",
+        "mean_errors": 19.891204314267487,
+        "missed": false,
+        "observed_errors": 24
+      },
+      {
+        "batch": 7,
+        "history": 7,
+        "instability": 0.0033883268157086288,
+        "interval": [
+          13,
+          29
+        ],
+        "key": "127:p(1|0)",
+        "mean_errors": 20.504024863211598,
+        "missed": false,
+        "observed_errors": 24
+      },
+      {
+        "batch": 8,
+        "history": 8,
+        "instability": 0.0040352378612873874,
+        "interval": [
+          13,
+          29
+        ],
+        "key": "127:p(1|0)",
+        "mean_errors": 20.94989743684991,
+        "missed": false,
+        "observed_errors": 20
+      },
+      {
+        "batch": 9,
+        "history": 9,
+        "instability": 0.0027376319007351027,
+        "interval": [
+          13,
+          29
+        ],
+        "key": "127:p(1|0)",
+        "mean_errors": 20.835905106852184,
+        "missed": false,
+        "observed_errors": 14
+      },
+      {
+        "batch": 10,
+        "history": 10,
+        "instability": 0.006659233006956854,
+        "interval": [
+          13,
+          28
+        ],
+        "key": "127:p(1|0)",
+        "mean_errors": 20.114509996043356,
+        "missed": false,
+        "observed_errors": 24
+      },
+      {
+        "batch": 11,
+        "history": 11,
+        "instability": 0.003277638045496076,
+        "interval": [
+          13,
+          29
+        ],
+        "key": "127:p(1|0)",
+        "mean_errors": 20.504465448228906,
+        "missed": false,
+        "observed_errors": 17
+      }
+    ],
+    "ibm_fez:54:p(0|1)": [
+      {
+        "batch": 1,
+        "history": 1,
+        "instability": 1.0,
+        "interval": [
+          24,
+          52
+        ],
+        "key": "54:p(0|1)",
+        "mean_errors": 37.49062734316421,
+        "missed": false,
+        "observed_errors": 36
+      },
+      {
+        "batch": 2,
+        "history": 2,
+        "instability": 1.0,
+        "interval": [
+          25,
+          49
+        ],
+        "key": "54:p(0|1)",
+        "mean_errors": 36.74490065680173,
+        "missed": false,
+        "observed_errors": 45
+      },
+      {
+        "batch": 3,
+        "history": 3,
+        "instability": 0.005027540075519004,
+        "interval": [
+          28,
+          52
+        ],
+        "key": "54:p(0|1)",
+        "mean_errors": 39.51783683810943,
+        "missed": false,
+        "observed_errors": 28
+      },
+      {
+        "batch": 4,
+        "history": 4,
+        "instability": 0.007984008186489438,
+        "interval": [
+          26,
+          48
+        ],
+        "key": "54:p(0|1)",
+        "mean_errors": 36.569069828478504,
+        "missed": false,
+        "observed_errors": 41
+      },
+      {
+        "batch": 5,
+        "history": 5,
+        "instability": 0.0038140906109236845,
+        "interval": [
+          27,
+          49
+        ],
+        "key": "54:p(0|1)",
+        "mean_errors": 37.501809853041614,
+        "missed": true,
+        "observed_errors": 26
+      },
+      {
+        "batch": 6,
+        "history": 6,
+        "instability": 0.009465157033930992,
+        "interval": [
+          25,
+          46
+        ],
+        "key": "54:p(0|1)",
+        "mean_errors": 35.49030407581888,
+        "missed": false,
+        "observed_errors": 28
+      },
+      {
+        "batch": 7,
+        "history": 7,
+        "instability": 0.015500323866140569,
+        "interval": [
+          24,
+          45
+        ],
+        "key": "54:p(0|1)",
+        "mean_errors": 34.35972111600993,
+        "missed": false,
+        "observed_errors": 26
+      },
+      {
+        "batch": 8,
+        "history": 8,
+        "instability": 0.010055475751246327,
+        "interval": [
+          23,
+          44
+        ],
+        "key": "54:p(0|1)",
+        "mean_errors": 33.13021380104345,
+        "missed": true,
+        "observed_errors": 54
+      },
+      {
+        "batch": 9,
+        "history": 9,
+        "instability": 0.14989005135729908,
+        "interval": [
+          26,
+          58
+        ],
+        "key": "54:p(0|1)",
+        "mean_errors": 38.50020049961675,
+        "missed": false,
+        "observed_errors": 34
+      },
+      {
+        "batch": 10,
+        "history": 10,
+        "instability": 0.014807150221189445,
+        "interval": [
+          26,
+          46
+        ],
+        "key": "54:p(0|1)",
+        "mean_errors": 35.65683531932567,
+        "missed": true,
+        "observed_errors": 22
+      },
+      {
+        "batch": 11,
+        "history": 11,
+        "instability": 0.028211408943263398,
+        "interval": [
+          24,
+          45
+        ],
+        "key": "54:p(0|1)",
+        "mean_errors": 33.998939783330925,
+        "missed": false,
+        "observed_errors": 31
+      }
+    ],
+    "ibm_fez:54:p(1|0)": [
+      {
+        "batch": 1,
+        "history": 1,
+        "instability": 1.0,
+        "interval": [
+          2,
+          15
+        ],
+        "key": "54:p(1|0)",
+        "mean_errors": 7.498125468632842,
+        "missed": false,
+        "observed_errors": 7
+      },
+      {
+        "batch": 2,
+        "history": 2,
+        "instability": 1.0,
+        "interval": [
+          2,
+          13
+        ],
+        "key": "54:p(1|0)",
+        "mean_errors": 7.249582169587795,
+        "missed": false,
+        "observed_errors": 3
+      },
+      {
+        "batch": 3,
+        "history": 3,
+        "instability": 0.006944737889693512,
+        "interval": [
+          2,
+          11
+        ],
+        "key": "54:p(1|0)",
+        "mean_errors": 5.820358931166377,
+        "missed": false,
+        "observed_errors": 3
+      },
+      {
+        "batch": 4,
+        "history": 4,
+        "instability": 0.010026969661507084,
+        "interval": [
+          1,
+          10
+        ],
+        "key": "54:p(1|0)",
+        "mean_errors": 5.104968549590387,
+        "missed": false,
+        "observed_errors": 5
+      },
+      {
+        "batch": 5,
+        "history": 5,
+        "instability": 0.003343196997968391,
+        "interval": [
+          1,
+          10
+        ],
+        "key": "54:p(1|0)",
+        "mean_errors": 5.09181811956133,
+        "missed": false,
+        "observed_errors": 4
+      },
+      {
+        "batch": 6,
+        "history": 6,
+        "instability": 0.0029121735047153655,
+        "interval": [
+          1,
+          9
+        ],
+        "key": "54:p(1|0)",
+        "mean_errors": 4.908227346379357,
+        "missed": false,
+        "observed_errors": 3
+      },
+      {
+        "batch": 7,
+        "history": 7,
+        "instability": 0.003794227591844794,
+        "interval": [
+          1,
+          9
+        ],
+        "key": "54:p(1|0)",
+        "mean_errors": 4.629675155488278,
+        "missed": false,
+        "observed_errors": 2
+      },
+      {
+        "batch": 8,
+        "history": 8,
+        "instability": 0.006602546163988103,
+        "interval": [
+          1,
+          8
+        ],
+        "key": "54:p(1|0)",
+        "mean_errors": 4.2850200885864185,
+        "missed": false,
+        "observed_errors": 4
+      },
+      {
+        "batch": 9,
+        "history": 9,
+        "instability": 0.0032961239238784882,
+        "interval": [
+          1,
+          8
+        ],
+        "key": "54:p(1|0)",
+        "mean_errors": 4.260836918722063,
+        "missed": false,
+        "observed_errors": 2
+      },
+      {
+        "batch": 10,
+        "history": 10,
+        "instability": 0.004317499397588411,
+        "interval": [
+          1,
+          8
+        ],
+        "key": "54:p(1|0)",
+        "mean_errors": 4.01994573725519,
+        "missed": false,
+        "observed_errors": 1
+      },
+      {
+        "batch": 11,
+        "history": 11,
+        "instability": 0.01384600816845822,
+        "interval": [
+          1,
+          7
+        ],
+        "key": "54:p(1|0)",
+        "mean_errors": 3.693090772733312,
+        "missed": false,
+        "observed_errors": 2
+      }
+    ],
+    "ibm_fez:59:p(0|1)": [
+      {
+        "batch": 1,
+        "history": 1,
+        "instability": 1.0,
+        "interval": [
+          23,
+          50
+        ],
+        "key": "59:p(0|1)",
+        "mean_errors": 35.49112721819545,
+        "missed": false,
+        "observed_errors": 28
+      },
+      {
+        "batch": 2,
+        "history": 2,
+        "instability": 1.0,
+        "interval": [
+          21,
+          44
+        ],
+        "key": "59:p(0|1)",
+        "mean_errors": 31.73652783402183,
+        "missed": false,
+        "observed_errors": 23
+      },
+      {
+        "batch": 3,
+        "history": 3,
+        "instability": 0.008830839695173495,
+        "interval": [
+          19,
+          39
+        ],
+        "key": "59:p(0|1)",
+        "mean_errors": 28.794459931061603,
+        "missed": false,
+        "observed_errors": 25
+      },
+      {
+        "batch": 4,
+        "history": 4,
+        "instability": 0.005808627705141337,
+        "interval": [
+          19,
+          38
+        ],
+        "key": "59:p(0|1)",
+        "mean_errors": 27.84191063836425,
+        "missed": true,
+        "observed_errors": 13
+      },
+      {
+        "batch": 5,
+        "history": 5,
+        "instability": 0.09459947790639622,
+        "interval": [
+          13,
+          34
+        ],
+        "key": "59:p(0|1)",
+        "mean_errors": 23.753611265178833,
+        "missed": false,
+        "observed_errors": 31
+      },
+      {
+        "batch": 6,
+        "history": 6,
+        "instability": 0.0060059162000088255,
+        "interval": [
+          17,
+          35
+        ],
+        "key": "59:p(0|1)",
+        "mean_errors": 25.877486271401384,
+        "missed": false,
+        "observed_errors": 25
+      },
+      {
+        "batch": 7,
+        "history": 7,
+        "instability": 0.0032772337707207763,
+        "interval": [
+          17,
+          35
+        ],
+        "key": "59:p(0|1)",
+        "mean_errors": 25.748121904080826,
+        "missed": false,
+        "observed_errors": 31
+      },
+      {
+        "batch": 8,
+        "history": 8,
+        "instability": 0.0036597999817722946,
+        "interval": [
+          18,
+          36
+        ],
+        "key": "59:p(0|1)",
+        "mean_errors": 26.43803605112972,
+        "missed": false,
+        "observed_errors": 35
+      },
+      {
+        "batch": 9,
+        "history": 9,
+        "instability": 0.009381904927442723,
+        "interval": [
+          19,
+          37
+        ],
+        "key": "59:p(0|1)",
+        "mean_errors": 27.464469146057954,
+        "missed": false,
+        "observed_errors": 32
+      },
+      {
+        "batch": 10,
+        "history": 10,
+        "instability": 0.006536547894996608,
+        "interval": [
+          19,
+          37
+        ],
+        "key": "59:p(0|1)",
+        "mean_errors": 27.93191728589964,
+        "missed": false,
+        "observed_errors": 34
+      },
+      {
+        "batch": 11,
+        "history": 11,
+        "instability": 0.005254414568711363,
+        "interval": [
+          20,
+          38
+        ],
+        "key": "59:p(0|1)",
+        "mean_errors": 28.547996229885023,
+        "missed": true,
+        "observed_errors": 39
+      }
+    ],
+    "ibm_fez:59:p(1|0)": [
+      {
+        "batch": 1,
+        "history": 1,
+        "instability": 1.0,
+        "interval": [
+          18,
+          43
+        ],
+        "key": "59:p(1|0)",
+        "mean_errors": 29.49262684328918,
+        "missed": true,
+        "observed_errors": 14
+      },
+      {
+        "batch": 2,
+        "history": 2,
+        "instability": 1.0,
+        "interval": [
+          13,
+          32
+        ],
+        "key": "59:p(1|0)",
+        "mean_errors": 21.542981858766538,
+        "missed": true,
+        "observed_errors": 9
+      },
+      {
+        "batch": 3,
+        "history": 3,
+        "instability": 0.3227740945554839,
+        "interval": [
+          7,
+          25
+        ],
+        "key": "59:p(1|0)",
+        "mean_errors": 15.564070395730003,
+        "missed": false,
+        "observed_errors": 9
+      },
+      {
+        "batch": 4,
+        "history": 4,
+        "instability": 0.08578966233273722,
+        "interval": [
+          5,
+          20
+        ],
+        "key": "59:p(1|0)",
+        "mean_errors": 11.981785077154562,
+        "missed": false,
+        "observed_errors": 16
+      },
+      {
+        "batch": 5,
+        "history": 5,
+        "instability": 0.005137591297725815,
+        "interval": [
+          7,
+          22
+        ],
+        "key": "59:p(1|0)",
+        "mean_errors": 13.780565207518778,
+        "missed": false,
+        "observed_errors": 16
+      },
+      {
+        "batch": 6,
+        "history": 6,
+        "instability": 0.00461548118625075,
+        "interval": [
+          8,
+          22
+        ],
+        "key": "59:p(1|0)",
+        "mean_errors": 14.556327802269344,
+        "missed": false,
+        "observed_errors": 9
+      },
+      {
+        "batch": 7,
+        "history": 7,
+        "instability": 0.005493197539165343,
+        "interval": [
+          7,
+          20
+        ],
+        "key": "59:p(1|0)",
+        "mean_errors": 13.187060223176887,
+        "missed": false,
+        "observed_errors": 13
+      },
+      {
+        "batch": 8,
+        "history": 8,
+        "instability": 0.0038129400831405725,
+        "interval": [
+          7,
+          20
+        ],
+        "key": "59:p(1|0)",
+        "mean_errors": 13.161894532102592,
+        "missed": false,
+        "observed_errors": 11
+      },
+      {
+        "batch": 9,
+        "history": 9,
+        "instability": 0.0030789024011963215,
+        "interval": [
+          7,
+          20
+        ],
+        "key": "59:p(1|0)",
+        "mean_errors": 12.768095819016683,
+        "missed": false,
+        "observed_errors": 7
+      },
+      {
+        "batch": 10,
+        "history": 10,
+        "instability": 0.008895841253975906,
+        "interval": [
+          6,
+          18
+        ],
+        "key": "59:p(1|0)",
+        "mean_errors": 11.850105550072518,
+        "missed": false,
+        "observed_errors": 9
+      },
+      {
+        "batch": 11,
+        "history": 11,
+        "instability": 0.007258034464880915,
+        "interval": [
+          6,
+          18
+        ],
+        "key": "59:p(1|0)",
+        "mean_errors": 11.47779170711954,
+        "missed": false,
+        "observed_errors": 12
+      }
+    ],
+    "ibm_fez:87:p(0|1)": [
+      {
+        "batch": 1,
+        "history": 1,
+        "instability": 1.0,
+        "interval": [
+          134,
+          192
+        ],
+        "key": "87:p(0|1)",
+        "mean_errors": 162.4593851537116,
+        "missed": false,
+        "observed_errors": 168
+      },
+      {
+        "batch": 2,
+        "history": 2,
+        "instability": 1.0,
+        "interval": [
+          140,
+          191
+        ],
+        "key": "87:p(0|1)",
+        "mean_errors": 165.2361040907503,
+        "missed": false,
+        "observed_errors": 160
+      },
+      {
+        "batch": 3,
+        "history": 3,
+        "instability": 0.0035324312652621984,
+        "interval": [
+          140,
+          188
+        ],
+        "key": "87:p(0|1)",
+        "mean_errors": 163.48218693585198,
+        "missed": false,
+        "observed_errors": 163
+      },
+      {
+        "batch": 4,
+        "history": 4,
+        "instability": 0.0030701842712505664,
+        "interval": [
+          141,
+          187
+        ],
+        "key": "87:p(0|1)",
+        "mean_errors": 163.3633031592908,
+        "missed": false,
+        "observed_errors": 171
+      },
+      {
+        "batch": 5,
+        "history": 5,
+        "instability": 0.003162001831410811,
+        "interval": [
+          143,
+          188
+        ],
+        "key": "87:p(0|1)",
+        "mean_errors": 164.90790666286878,
+        "missed": false,
+        "observed_errors": 166
+      },
+      {
+        "batch": 6,
+        "history": 6,
+        "instability": 0.002899304462288917,
+        "interval": [
+          143,
+          188
+        ],
+        "key": "87:p(0|1)",
+        "mean_errors": 165.08666128623477,
+        "missed": false,
+        "observed_errors": 169
+      },
+      {
+        "batch": 7,
+        "history": 7,
+        "instability": 0.0027877087558243908,
+        "interval": [
+          144,
+          188
+        ],
+        "key": "87:p(0|1)",
+        "mean_errors": 165.65273192742356,
+        "missed": false,
+        "observed_errors": 169
+      },
+      {
+        "batch": 8,
+        "history": 8,
+        "instability": 0.002776680545732632,
+        "interval": [
+          144,
+          188
+        ],
+        "key": "87:p(0|1)",
+        "mean_errors": 166.07526071207536,
+        "missed": false,
+        "observed_errors": 177
+      },
+      {
+        "batch": 9,
+        "history": 9,
+        "instability": 0.0035240433061102037,
+        "interval": [
+          146,
+          190
+        ],
+        "key": "87:p(0|1)",
+        "mean_errors": 167.32080661840462,
+        "missed": false,
+        "observed_errors": 178
+      },
+      {
+        "batch": 10,
+        "history": 10,
+        "instability": 0.004132906172076345,
+        "interval": [
+          147,
+          191
+        ],
+        "key": "87:p(0|1)",
+        "mean_errors": 168.4188890260572,
+        "missed": false,
+        "observed_errors": 169
+      },
+      {
+        "batch": 11,
+        "history": 11,
+        "instability": 0.002804930792542281,
+        "interval": [
+          147,
+          191
+        ],
+        "key": "87:p(0|1)",
+        "mean_errors": 168.44862622678306,
+        "missed": false,
+        "observed_errors": 185
+      }
+    ],
+    "ibm_fez:87:p(1|0)": [
+      {
+        "batch": 1,
+        "history": 1,
+        "instability": 1.0,
+        "interval": [
+          129,
+          186
+        ],
+        "key": "87:p(1|0)",
+        "mean_errors": 156.46088477880528,
+        "missed": false,
+        "observed_errors": 160
+      },
+      {
+        "batch": 2,
+        "history": 2,
+        "instability": 1.0,
+        "interval": [
+          134,
+          184
+        ],
+        "key": "87:p(1|0)",
+        "mean_errors": 158.2347480512891,
+        "missed": false,
+        "observed_errors": 141
+      },
+      {
+        "batch": 3,
+        "history": 3,
+        "instability": 0.00515736530210232,
+        "interval": [
+          130,
+          176
+        ],
+        "key": "87:p(1|0)",
+        "mean_errors": 152.4473883814504,
+        "missed": false,
+        "observed_errors": 132
+      },
+      {
+        "batch": 4,
+        "history": 4,
+        "instability": 0.011980230290886792,
+        "interval": [
+          126,
+          170
+        ],
+        "key": "87:p(1|0)",
+        "mean_errors": 147.21091737579417,
+        "missed": false,
+        "observed_errors": 150
+      },
+      {
+        "batch": 5,
+        "history": 5,
+        "instability": 0.0038005832625676926,
+        "interval": [
+          127,
+          170
+        ],
+        "key": "87:p(1|0)",
+        "mean_errors": 147.84924724384635,
+        "missed": false,
+        "observed_errors": 147
+      },
+      {
+        "batch": 6,
+        "history": 6,
+        "instability": 0.002765295571752028,
+        "interval": [
+          127,
+          169
+        ],
+        "key": "87:p(1|0)",
+        "mean_errors": 147.7141956098453,
+        "missed": true,
+        "observed_errors": 201
+      },
+      {
+        "batch": 7,
+        "history": 7,
+        "instability": 0.7547954200638227,
+        "interval": [
+          144,
+          231
+        ],
+        "key": "87:p(1|0)",
+        "mean_errors": 189.97324543896337,
+        "missed": false,
+        "observed_errors": 179
+      },
+      {
+        "batch": 8,
+        "history": 8,
+        "instability": 0.8336169070119003,
+        "interval": [
+          151,
+          216
+        ],
+        "key": "87:p(1|0)",
+        "mean_errors": 185.20704511365523,
+        "missed": false,
+        "observed_errors": 178
+      },
+      {
+        "batch": 9,
+        "history": 9,
+        "instability": 0.00759671077665494,
+        "interval": [
+          156,
+          211
+        ],
+        "key": "87:p(1|0)",
+        "mean_errors": 183.75423057778795,
+        "missed": false,
+        "observed_errors": 162
+      },
+      {
+        "batch": 10,
+        "history": 10,
+        "instability": 0.008267089761694208,
+        "interval": [
+          148,
+          202
+        ],
+        "key": "87:p(1|0)",
+        "mean_errors": 174.83314896004103,
+        "missed": false,
+        "observed_errors": 165
+      },
+      {
+        "batch": 11,
+        "history": 11,
+        "instability": 0.007231893481143216,
+        "interval": [
+          146,
+          197
+        ],
+        "key": "87:p(1|0)",
+        "mean_errors": 170.98747752988135,
+        "missed": true,
+        "observed_errors": 201
+      }
+    ]
+  },
+  "schema_version": 1,
+  "series": [
+    {
+      "batches": 12,
+      "boundary_probabilities": [
+        0.001588657829564759,
+        0.001215477705295996,
+        0.0016554680974164295,
+        0.0017193185977523607,
+        0.0024222907108964672,
+        0.9999999985228598,
+        0.0022813242366785634,
+        0.9999704553792625,
+        0.002133631949075997,
+        0.0018358647783044465,
+        0.0016267399310543136
+      ],
+      "decision": "change",
+      "errors": [
+        40,
+        37,
+        32,
+        39,
+        39,
+        44,
+        111,
+        119,
+        62,
+        47,
+        62,
+        58
+      ],
+      "key": "108:p(0|1)",
+      "located_changes": [
+        5,
+        7
+      ],
+      "log_evidence": {
+        "change": -57.50215218648397,
+        "constant": -109.78530552483981,
+        "jitter": -61.35858347909516
+      },
+      "map_segments": [
+        {
+          "errors": 231,
+          "first": 0,
+          "last": 5,
+          "rate": 0.009645431440356652,
+          "shots": 24000
+        },
+        {
+          "errors": 230,
+          "first": 6,
+          "last": 7,
+          "rate": 0.028808898887639045,
+          "shots": 8000
+        },
+        {
+          "errors": 229,
+          "first": 8,
+          "last": 11,
+          "rate": 0.014342853571651772,
+          "shots": 16000
+        }
+      ],
+      "model_probabilities": {
+        "change": 0.9792944643862146,
+        "constant": 1.9258759430876526e-23,
+        "jitter": 0.020705535613784756
+      },
+      "pooled_rate": 0.014375,
+      "registered_p_c1_p": 2.741337413464207e-24,
+      "sensitivity": {
+        "0.02": {
+          "change": 0.9325820521436307,
+          "constant": 6.270719402326657e-23,
+          "jitter": 0.06741794785637255
+        },
+        "0.1": {
+          "change": 0.9792944643862146,
+          "constant": 1.9258759430876526e-23,
+          "jitter": 0.020705535613784756
+        },
+        "0.3": {
+          "change": 0.9701762227304171,
+          "constant": 2.77398741316607e-23,
+          "jitter": 0.029823777269586356
+        }
+      },
+      "shots": [
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000
+      ]
+    },
+    {
+      "batches": 12,
+      "boundary_probabilities": [
+        0.12567092626277546,
+        0.5509348618466677,
+        0.11289514328820156,
+        0.00411411748771515,
+        0.0019697511124757727,
+        0.0017575780156904152,
+        0.0013870084062755138,
+        0.012966126322716352,
+        0.053698120596609195,
+        0.003071053204316336,
+        0.002845669377564338
+      ],
+      "decision": "undetermined",
+      "errors": [
+        14,
+        9,
+        5,
+        1,
+        3,
+        3,
+        6,
+        9,
+        5,
+        0,
+        3,
+        2
+      ],
+      "key": "108:p(1|0)",
+      "located_changes": [],
+      "log_evidence": {
+        "change": -41.207718620450265,
+        "constant": -42.081755080458706,
+        "jitter": -38.34616895750469
+      },
+      "map_segments": [
+        {
+          "errors": 23,
+          "first": 0,
+          "last": 1,
+          "rate": 0.002937132858392701,
+          "shots": 8000
+        },
+        {
+          "errors": 37,
+          "first": 2,
+          "last": 11,
+          "rate": 0.0009374765630859229,
+          "shots": 40000
+        }
+      ],
+      "model_probabilities": {
+        "change": 0.05289362154375292,
+        "constant": 0.0220705975662478,
+        "jitter": 0.925035780889997
+      },
+      "pooled_rate": 0.00125,
+      "registered_p_c1_p": 0.00016023334314814835,
+      "sensitivity": {
+        "0.02": {
+          "change": 0.0803980907458637,
+          "constant": 0.02142965576198878,
+          "jitter": 0.8981722534921487
+        },
+        "0.1": {
+          "change": 0.05289362154375292,
+          "constant": 0.0220705975662478,
+          "jitter": 0.925035780889997
+        },
+        "0.3": {
+          "change": 0.010493121545843725,
+          "constant": 0.023058664369880754,
+          "jitter": 0.966448214084278
+        }
+      },
+      "shots": [
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000
+      ]
+    },
+    {
+      "batches": 12,
+      "boundary_probabilities": [
+        0.001752382006977898,
+        0.001685381566560974,
+        0.001177263645464691,
+        0.0014727568582032795,
+        0.0012710046335473702,
+        0.0028236237508420248,
+        0.0037844837554520472,
+        0.00971697992859716,
+        0.7333787945548985,
+        0.2114513419339123,
+        0.0030624404726010503
+      ],
+      "decision": "undetermined",
+      "errors": [
+        54,
+        40,
+        54,
+        62,
+        47,
+        57,
+        37,
+        60,
+        37,
+        65,
+        78,
+        73
+      ],
+      "key": "127:p(0|1)",
+      "located_changes": [],
+      "log_evidence": {
+        "change": -56.61085167721989,
+        "constant": -58.74805340813883,
+        "jitter": -54.58642800224379
+      },
+      "map_segments": [
+        {
+          "errors": 448,
+          "first": 0,
+          "last": 8,
+          "rate": 0.012457987278131162,
+          "shots": 36000
+        },
+        {
+          "errors": 216,
+          "first": 9,
+          "last": 11,
+          "rate": 0.018040163319723357,
+          "shots": 12000
+        }
+      ],
+      "model_probabilities": {
+        "change": 0.11507836837555906,
+        "constant": 0.013577467666057207,
+        "jitter": 0.871344163958386
+      },
+      "pooled_rate": 0.013833333333333333,
+      "registered_p_c1_p": 0.00013889845966665596,
+      "sensitivity": {
+        "0.02": {
+          "change": 0.17067696067309235,
+          "constant": 0.01272441123459412,
+          "jitter": 0.816598628092317
+        },
+        "0.1": {
+          "change": 0.11507836837555906,
+          "constant": 0.013577467666057207,
+          "jitter": 0.871344163958386
+        },
+        "0.3": {
+          "change": 0.02314716311055241,
+          "constant": 0.014987980102843213,
+          "jitter": 0.9618648567866026
+        }
+      },
+      "shots": [
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000
+      ]
+    },
+    {
+      "batches": 12,
+      "boundary_probabilities": [
+        0.0015953613028653973,
+        0.0012042586319556958,
+        0.0010685478337664836,
+        0.0010224847107660206,
+        0.000896304878986873,
+        0.0008430997039680703,
+        0.0008473649892411154,
+        0.0011650127701443294,
+        0.0013179775899152188,
+        0.0010977347618253326,
+        0.0019428849078917793
+      ],
+      "decision": "undetermined",
+      "errors": [
+        22,
+        21,
+        21,
+        21,
+        19,
+        15,
+        24,
+        24,
+        20,
+        14,
+        24,
+        17
+      ],
+      "key": "127:p(1|0)",
+      "located_changes": [],
+      "log_evidence": {
+        "change": -42.981713498457474,
+        "constant": -37.86223500502648,
+        "jitter": -38.89238313592
+      },
+      "map_segments": [
+        {
+          "errors": 242,
+          "first": 0,
+          "last": 11,
+          "rate": 0.005051978083789921,
+          "shots": 48000
+        }
+      ],
+      "model_probabilities": {
+        "change": 0.004386964930490467,
+        "constant": 0.7337116629156811,
+        "jitter": 0.2619013721538287
+      },
+      "pooled_rate": 0.0050416666666666665,
+      "registered_p_c1_p": 0.8366437500538051,
+      "sensitivity": {
+        "0.02": {
+          "change": 0.007018813814826483,
+          "constant": 0.731772136057906,
+          "jitter": 0.26120905012726864
+        },
+        "0.1": {
+          "change": 0.004386964930490467,
+          "constant": 0.7337116629156811,
+          "jitter": 0.2619013721538287
+        },
+        "0.3": {
+          "change": 0.0007651855554310678,
+          "constant": 0.7363807137159275,
+          "jitter": 0.26285410072864096
+        }
+      },
+      "shots": [
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000
+      ]
+    },
+    {
+      "batches": 12,
+      "boundary_probabilities": [
+        0.0016815742595630457,
+        0.0013547262241956734,
+        0.004748079261078898,
+        0.0014859221552548571,
+        0.003535812340513678,
+        0.0012177147140948292,
+        0.0008864154874929851,
+        0.001875039883671758,
+        0.005011166276045087,
+        0.009146171065073797,
+        0.0017185414134590798
+      ],
+      "decision": "undetermined",
+      "errors": [
+        37,
+        36,
+        45,
+        28,
+        41,
+        26,
+        28,
+        26,
+        54,
+        34,
+        22,
+        31
+      ],
+      "key": "54:p(0|1)",
+      "located_changes": [],
+      "log_evidence": {
+        "change": -55.115465996455455,
+        "constant": -50.90280853659179,
+        "jitter": -49.476884218120176
+      },
+      "map_segments": [
+        {
+          "errors": 408,
+          "first": 0,
+          "last": 11,
+          "rate": 0.008510239370013125,
+          "shots": 48000
+        }
+      ],
+      "model_probabilities": {
+        "change": 0.002860415171789892,
+        "constant": 0.19318035590943447,
+        "jitter": 0.8039592289187776
+      },
+      "pooled_rate": 0.0085,
+      "registered_p_c1_p": 0.005234280839961633,
+      "sensitivity": {
+        "0.02": {
+          "change": 0.004458681552437577,
+          "constant": 0.19287071654404422,
+          "jitter": 0.8026706019035196
+        },
+        "0.1": {
+          "change": 0.002860415171789892,
+          "constant": 0.19318035590943447,
+          "jitter": 0.8039592289187776
+        },
+        "0.3": {
+          "change": 0.0005530757703715343,
+          "constant": 0.19362736719406454,
+          "jitter": 0.8058195570355643
+        }
+      },
+      "shots": [
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000
+      ]
+    },
+    {
+      "batches": 12,
+      "boundary_probabilities": [
+        0.005728323259828875,
+        0.025657615170485783,
+        0.007773381757293407,
+        0.003974370317113763,
+        0.008034559249703982,
+        0.01084911097011723,
+        0.008625676951528698,
+        0.00403659590912174,
+        0.009633085207614928,
+        0.006048930134024853,
+        0.0021949527640765204
+      ],
+      "decision": "undetermined",
+      "errors": [
+        7,
+        7,
+        3,
+        3,
+        5,
+        4,
+        3,
+        2,
+        4,
+        2,
+        1,
+        2
+      ],
+      "key": "54:p(1|0)",
+      "located_changes": [],
+      "log_evidence": {
+        "change": -32.46376124010746,
+        "constant": -29.384006002705163,
+        "jitter": -30.17007551581986
+      },
+      "map_segments": [
+        {
+          "errors": 43,
+          "first": 0,
+          "last": 11,
+          "rate": 0.0009062311201849961,
+          "shots": 48000
+        }
+      ],
+      "model_probabilities": {
+        "change": 0.030614295550181397,
+        "constant": 0.6659551407968457,
+        "jitter": 0.3034305636529746
+      },
+      "pooled_rate": 0.0008958333333333333,
+      "registered_p_c1_p": 0.4347280226041697,
+      "sensitivity": {
+        "0.02": {
+          "change": 0.04799669999185065,
+          "constant": 0.6540136591510947,
+          "jitter": 0.29798964085705426
+        },
+        "0.1": {
+          "change": 0.030614295550181397,
+          "constant": 0.6659551407968457,
+          "jitter": 0.3034305636529746
+        },
+        "0.3": {
+          "change": 0.005550564056497811,
+          "constant": 0.6831735923988769,
+          "jitter": 0.3112758435446266
+        }
+      },
+      "shots": [
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000
+      ]
+    },
+    {
+      "batches": 12,
+      "boundary_probabilities": [
+        0.003195600914044354,
+        0.0019588653269018543,
+        0.001222469265451233,
+        0.002517710342482261,
+        0.01686195243678857,
+        0.008499958012402359,
+        0.027063683635725477,
+        0.021862366355323494,
+        0.00771227241995314,
+        0.007775587735814417,
+        0.00699228492981921
+      ],
+      "decision": "undetermined",
+      "errors": [
+        35,
+        28,
+        23,
+        25,
+        13,
+        31,
+        25,
+        31,
+        35,
+        32,
+        34,
+        39
+      ],
+      "key": "59:p(0|1)",
+      "located_changes": [],
+      "log_evidence": {
+        "change": -49.952151467357076,
+        "constant": -46.988498823555446,
+        "jitter": -47.02541202468183
+      },
+      "map_segments": [
+        {
+          "errors": 351,
+          "first": 0,
+          "last": 11,
+          "rate": 0.007322764109081061,
+          "shots": 48000
+        }
+      ],
+      "model_probabilities": {
+        "change": 0.02561786663707235,
+        "constant": 0.49618193671872507,
+        "jitter": 0.4782001966442038
+      },
+      "pooled_rate": 0.0073125,
+      "registered_p_c1_p": 0.03774795670406773,
+      "sensitivity": {
+        "0.02": {
+          "change": 0.039393405751784814,
+          "constant": 0.4891670567827682,
+          "jitter": 0.4714395374654484
+        },
+        "0.1": {
+          "change": 0.02561786663707235,
+          "constant": 0.49618193671872507,
+          "jitter": 0.4782001966442038
+        },
+        "0.3": {
+          "change": 0.005004067481776457,
+          "constant": 0.5066790450274591,
+          "jitter": 0.48831688749076657
+        }
+      },
+      "shots": [
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000
+      ]
+    },
+    {
+      "batches": 12,
+      "boundary_probabilities": [
+        0.819042585863279,
+        0.05837987914743044,
+        0.0031170271953285963,
+        0.0013565605175751042,
+        0.001712128014215843,
+        0.004405981612710606,
+        0.0018115008009791677,
+        0.002634433406447167,
+        0.0026554658275134715,
+        0.0012676020361504323,
+        0.001504121065073609
+      ],
+      "decision": "undetermined",
+      "errors": [
+        29,
+        14,
+        9,
+        9,
+        16,
+        16,
+        9,
+        13,
+        11,
+        7,
+        9,
+        12
+      ],
+      "key": "59:p(1|0)",
+      "located_changes": [],
+      "log_evidence": {
+        "change": -42.93865191192778,
+        "constant": -44.19496932336743,
+        "jitter": -42.824293909712424
+      },
+      "map_segments": [
+        {
+          "errors": 29,
+          "first": 0,
+          "last": 0,
+          "rate": 0.007373156710822295,
+          "shots": 4000
+        },
+        {
+          "errors": 125,
+          "first": 1,
+          "last": 11,
+          "rate": 0.00285220790436581,
+          "shots": 44000
+        }
+      ],
+      "model_probabilities": {
+        "change": 0.41565282676694904,
+        "constant": 0.1183365814553489,
+        "jitter": 0.46601059177770093
+      },
+      "pooled_rate": 0.0032083333333333334,
+      "registered_p_c1_p": 0.008433539840134074,
+      "sensitivity": {
+        "0.02": {
+          "change": 0.5314416926003923,
+          "constant": 0.09488809195977806,
+          "jitter": 0.37367021543982887
+        },
+        "0.1": {
+          "change": 0.41565282676694904,
+          "constant": 0.1183365814553489,
+          "jitter": 0.46601059177770093
+        },
+        "0.3": {
+          "change": 0.11210863128728966,
+          "constant": 0.1798075426562702,
+          "jitter": 0.7080838260564372
+        }
+      },
+      "shots": [
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000
+      ]
+    },
+    {
+      "batches": 12,
+      "boundary_probabilities": [
+        0.0017897912093518813,
+        0.001282546550975069,
+        0.0015512070714636108,
+        0.0018710303593270957,
+        0.0015613617456274635,
+        0.001850476680199022,
+        0.002005245249310504,
+        0.002390257736704416,
+        0.001873037954908164,
+        0.0015878825000791672,
+        0.0031112081725457553
+      ],
+      "decision": "undetermined",
+      "errors": [
+        162,
+        168,
+        160,
+        163,
+        171,
+        166,
+        169,
+        169,
+        177,
+        178,
+        169,
+        185
+      ],
+      "key": "87:p(0|1)",
+      "located_changes": [],
+      "log_evidence": {
+        "change": -53.579784899439275,
+        "constant": -48.9412417414661,
+        "jitter": -50.07098896801108
+      },
+      "map_segments": [
+        {
+          "errors": 2037,
+          "first": 0,
+          "last": 11,
+          "rate": 0.042447032353492634,
+          "shots": 48000
+        }
+      ],
+      "model_probabilities": {
+        "change": 0.0072568083333830755,
+        "constant": 0.7503076081514768,
+        "jitter": 0.2424355835151407
+      },
+      "pooled_rate": 0.0424375,
+      "registered_p_c1_p": 0.9822563054533393,
+      "sensitivity": {
+        "0.02": {
+          "change": 0.011585727638190711,
+          "constant": 0.7470358445002756,
+          "jitter": 0.24137842786153246
+        },
+        "0.1": {
+          "change": 0.0072568083333830755,
+          "constant": 0.7503076081514768,
+          "jitter": 0.2424355835151407
+        },
+        "0.3": {
+          "change": 0.0012704662738219046,
+          "constant": 0.754832039071766,
+          "jitter": 0.2438974946544088
+        }
+      },
+      "shots": [
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000
+      ]
+    },
+    {
+      "batches": 12,
+      "boundary_probabilities": [
+        0.0020408816155273817,
+        0.0036620081144063364,
+        0.001968009893749881,
+        0.008261903055045743,
+        0.04403526349971745,
+        0.9164719856300435,
+        0.007270246737768259,
+        0.0027021936628763813,
+        0.0018547922324116148,
+        0.0016675800232699022,
+        0.009438065364068791
+      ],
+      "decision": "undetermined",
+      "errors": [
+        156,
+        160,
+        141,
+        132,
+        150,
+        147,
+        201,
+        179,
+        178,
+        162,
+        165,
+        201
+      ],
+      "key": "87:p(1|0)",
+      "located_changes": [],
+      "log_evidence": {
+        "change": -60.72853470472791,
+        "constant": -63.50765439775397,
+        "jitter": -60.355844141115085
+      },
+      "map_segments": [
+        {
+          "errors": 886,
+          "first": 0,
+          "last": 5,
+          "rate": 0.03693596100162493,
+          "shots": 24000
+        },
+        {
+          "errors": 1086,
+          "first": 6,
+          "last": 11,
+          "rate": 0.04526894712720304,
+          "shots": 24000
+        }
+      ],
+      "model_probabilities": {
+        "change": 0.39781547968087205,
+        "constant": 0.02470161400575507,
+        "jitter": 0.5774829063133752
+      },
+      "pooled_rate": 0.04108333333333333,
+      "registered_p_c1_p": 0.0005079414197975408,
+      "sensitivity": {
+        "0.02": {
+          "change": 0.5103605372496802,
+          "constant": 0.02008501481312394,
+          "jitter": 0.46955444793719503
+        },
+        "0.1": {
+          "change": 0.39781547968087205,
+          "constant": 0.02470161400575507,
+          "jitter": 0.5774829063133752
+        },
+        "0.3": {
+          "change": 0.10851384280930676,
+          "constant": 0.03656876954380713,
+          "jitter": 0.8549173876468831
+        }
+      },
+      "shots": [
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000,
+        4000
+      ]
+    }
+  ],
+  "settings": {
+    "change_prob": 0.1,
+    "decision_level": 0.95,
+    "forecast_level": 0.9,
+    "locate_level": 0.9,
+    "phi_log10_range": [
+      1.0,
+      6.0
+    ],
+    "sensitivity_change_probs": [
+      0.02,
+      0.1,
+      0.3
+    ],
+    "stable_batches": 3
+  },
+  "source": {
+    "backend": "ibm_fez",
+    "run_entry_sha256": "7c3750bd89e12e17b39bc0c94abfba8a49b3003bc14312b69820d82e7d0e48d1",
+    "run_id": "V03_P_pilot-20261013T234830-220ff3"
+  },
+  "summary": {
+    "by_instability_threshold": [
+      {
+        "accepted": 78,
+        "missed": 14,
+        "threshold": 0.1
+      },
+      {
+        "accepted": 81,
+        "missed": 14,
+        "threshold": 0.2
+      },
+      {
+        "accepted": 81,
+        "missed": 14,
+        "threshold": 0.3
+      },
+      {
+        "accepted": 83,
+        "missed": 14,
+        "threshold": 0.4
+      },
+      {
+        "accepted": 83,
+        "missed": 14,
+        "threshold": 0.5
+      },
+      {
+        "accepted": 84,
+        "missed": 14,
+        "threshold": 0.6
+      },
+      {
+        "accepted": 84,
+        "missed": 14,
+        "threshold": 0.7
+      },
+      {
+        "accepted": 85,
+        "missed": 14,
+        "threshold": 0.8
+      },
+      {
+        "accepted": 86,
+        "missed": 14,
+        "threshold": 0.9
+      },
+      {
+        "accepted": 110,
+        "missed": 17,
+        "threshold": 1.0
+      }
+    ],
+    "decisions": {
+      "change": 1,
+      "undetermined": 9
+    },
+    "forecasts": 110,
+    "forecasts_missed": 17,
+    "nominal_miss_rate": 0.1,
+    "series": 10
+  },
+  "triad_request": {
+    "independence_caveat": "The ten series were measured in parallel on one device over the same two hours. TRIAD treats each as an independent sequence; that assumption is doubtful here, so no certificate from this request supports a deployment claim.",
+    "path": "docs/evidence/triad-request-fez.json",
+    "sha256": "c89f00495ce8ab8e0552b24eb4d5d8676e646b81b9433cc81aec7633607e5215"
+  },
+  "warning": "Exploratory. The same 12 batches were analysed before; these results generate hypotheses for the independent follow-up (experiments/P04_FOLLOWUP_PLAN.md) and confirm nothing."
+}
