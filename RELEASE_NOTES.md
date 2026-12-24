@@ -1,6 +1,12 @@
 # Release notes
 
-## Unreleased: evidence explorer and explicit session guarantees
+## v0.3.0 (2026-12-24)
+
+The first tagged release. It includes every entry below down to v0.1.0: the two
+entries marked "Included in v0.3.0" and the v0.3.0 and v0.2.0 development notes.
+The research outcomes they record are unchanged.
+
+## Included in v0.3.0: evidence explorer and explicit session guarantees
 
 - **Offline evidence explorer:** a responsive, self-contained HTML report with
   selectable qubits, exact recorded counts, UTC batch inspection, historical
@@ -24,7 +30,7 @@
   evidence and the historical report are unchanged. P.C1 remains failed, P.C2
   passed, and the hardware alerts' true/false labels remain unknown.
 
-## Unreleased: post-P research integrity and safety hardening
+## Included in v0.3.0: post-P research integrity and safety hardening
 
 - **Research record:** synchronized README, paper and `CITATION.cff` with
   the complete IBM Fez pilot. Added `docs/report/HARDWARE_ADDENDUM.md`.
@@ -40,7 +46,7 @@
   proposal for independent P04 hardware validation and fair CUSUM baselines;
   no thresholds silently recalibrated and no new hardware jobs submitted.
 
-## v0.3.0 (development, not yet released)
+## v0.3.0 development notes
 
 Research release addressing three of the v0.2 release blockers. The new
 methods were tested in a new preregistered simulation study
@@ -121,7 +127,7 @@ on 2026-10-13/14.
 - The v0.1 and v0.2 pipelines pin their original behaviour; recorded v0.2
   runs (Experiments C and E) re-run bit-identically with the v0.3 code.
 
-## v0.2.0 (development, not yet released)
+## v0.2.0 development notes (never released separately; included in v0.3.0)
 
 Research release. All validation is in simulation; nothing has been run on
 quantum hardware.
