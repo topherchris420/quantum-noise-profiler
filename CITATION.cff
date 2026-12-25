@@ -6,7 +6,8 @@ authors:
   - family-names: "Woodyard"
     given-names: "Christopher"
     affiliation: "Vers3Dynamics"
-version: "0.3.0.dev0"
+version: "0.3.0"
+date-released: "2026-12-24"
 license: MIT
 repository-code: "https://github.com/topherchris420/quantum-noise-profiler"
 keywords:
