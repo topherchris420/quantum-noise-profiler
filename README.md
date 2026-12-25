@@ -10,7 +10,7 @@ from ordinary workloads, and dedicated measurements. Its monitoring engine
 reports the evidence behind each warning. Its offline explorer lets you inspect
 the first physical-QPU experiment, down to the recorded shot counts.
 
-[Explore the evidence](#explore-the-real-hardware-data) · [Use the Python API](#use-the-monitor) · [Results and limits](#what-the-evidence-says) · [Reproduce](#reproduce-and-verify)
+[Explore the evidence](#explore-the-real-hardware-data) · [Install v0.3.0](#install-the-v030-release) · [Use the Python API](#use-the-monitor) · [Results and limits](#what-the-evidence-says) · [Reproduce](#reproduce-and-verify)
 
 > **v0.3 research prototype · hardware warning accuracy is not established.**
 > The simulation study passed 40/40 preregistered criteria. The first real-device
@@ -21,18 +21,16 @@ the first physical-QPU experiment, down to the recorded shot counts.
 
 ## Explore the real hardware data
 
-No IBM account, API key, quantum SDK or web server is needed. From a local clone:
+**Start here, with no installation.** Open the
+[generated HTML snapshot from the v0.3.0 tag](https://github.com/topherchris420/quantum-noise-profiler/blob/v0.3.0/docs/evidence-explorer.html),
+choose **Download raw file**, then open the saved HTML in your browser.
+GitHub’s file viewer shows source rather than running the report. The downloaded
+file is self-contained and works offline; no Python, IBM account, API key, quantum
+SDK or server is needed.
 
-```bash
-git clone https://github.com/topherchris420/quantum-noise-profiler.git
-cd quantum-noise-profiler
-python -m pip install -e .
-python -m qnp report
-```
-
-Open **`qnp-evidence.html`** in your browser. The report is self-contained and
-works offline. You can also download the [generated HTML snapshot](docs/evidence-explorer.html)
-and open it locally; GitHub's file viewer does not execute HTML.
+Under **Signals**, choose qubit 108 and **Prepared 1 → measured 0** to inspect
+the recorded excursion, including its recovery and the underlying counts.
+The historical warnings are not ground-truth labels for hardware degradation.
 
 The explorer lets you:
 
@@ -53,14 +51,116 @@ from raw counts. It refuses missing or mismatched evidence and excludes fake,
 rehearsal and smoke runs from hardware results. T1, alert and simulation summaries
 are shown as recorded; the separate verifier recomputes those too.
 
-```bash
-python -m qnp report --results-dir results --output my-report.html
-python -m qnp demo       # deterministic synthetic example; prints strict JSON
-qnp --help              # equivalent installed command
+## Install the v0.3.0 release
+
+**Optional:** the explorer above does not require an installation. For the
+Python API and the synthetic demo, use the
+[December 25, 2026 research pre-release](https://github.com/topherchris420/quantum-noise-profiler/releases/tag/v0.3.0).
+CI tested Python 3.10–3.13 on Linux, Windows and macOS (package metadata requires
+Python 3.10 or newer). The core dependencies are NumPy ≥ 1.24 and SciPy ≥ 1.11;
+quantum-provider SDKs are optional.
+
+Download all three release assets into the same new directory:
+
+- [Wheel (recommended)](https://github.com/topherchris420/quantum-noise-profiler/releases/download/v0.3.0/quantum_noise_profiler-0.3.0-py3-none-any.whl)
+- [Source distribution](https://github.com/topherchris420/quantum-noise-profiler/releases/download/v0.3.0/quantum_noise_profiler-0.3.0.tar.gz)
+- [SHA256SUMS.txt](https://github.com/topherchris420/quantum-noise-profiler/releases/download/v0.3.0/SHA256SUMS.txt)
+
+The wheel contains the Python package and report template; the source
+distribution contains the package source and tests. Neither contains the
+recorded research dataset or the generated, populated evidence explorer.
+Use the tagged HTML above for inspection, or the full tagged repository for
+regeneration.
+
+### 1. Verify the downloads before installing
+
+Run the commands from the directory containing the three files. The checksum
+manifest's own SHA-256 is taken from the release asset digest. Stop if a
+digest differs or any file is missing.
+
+**Windows (PowerShell)**
+
+```powershell
+$expectedManifest = 'e52e80e8376893dd6cb351c9fe3b165e299ce183313df1c78debcf45ea7eda7d'
+if ((Get-FileHash -LiteralPath SHA256SUMS.txt -Algorithm SHA256 -ErrorAction Stop).Hash -ne $expectedManifest) {
+    throw 'Checksum manifest mismatch'
+}
+Get-Content -LiteralPath SHA256SUMS.txt -ErrorAction Stop | ForEach-Object {
+    $expected, $name = $_ -split '\s+', 2
+    if ((Get-FileHash -LiteralPath $name -Algorithm SHA256 -ErrorAction Stop).Hash -ne $expected) {
+        throw "Checksum mismatch: $name"
+    }
+    Write-Output "Verified: $name"
+}
 ```
 
-Reports never overwrite `results/`. Use `--force` to replace an existing HTML
-export. [Explorer guide and verification scope →](docs/EVIDENCE_EXPLORER.md)
+**POSIX shell (Linux / macOS)**
+
+```sh
+expected=e52e80e8376893dd6cb351c9fe3b165e299ce183313df1c78debcf45ea7eda7d
+if command -v sha256sum >/dev/null 2>&1; then
+    printf '%s  SHA256SUMS.txt\n' "$expected" | sha256sum -c - &&
+        sha256sum -c SHA256SUMS.txt
+else
+    printf '%s  SHA256SUMS.txt\n' "$expected" | shasum -a 256 -c - &&
+        shasum -a 256 -c SHA256SUMS.txt
+fi
+```
+
+Both package archives must report success. These checks verify byte equality
+with the recorded release, not independent publisher authentication or scientific
+validity.
+
+### 2. Install the verified wheel in an isolated environment
+
+**Windows (PowerShell)**
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install .\quantum_noise_profiler-0.3.0-py3-none-any.whl
+.\.venv\Scripts\python.exe -m qnp --version
+.\.venv\Scripts\python.exe -m qnp demo
+```
+
+**POSIX shell (Linux / macOS)**
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install ./quantum_noise_profiler-0.3.0-py3-none-any.whl
+.venv/bin/python -m qnp --version
+.venv/bin/python -m qnp demo
+```
+
+Use a Python interpreter in the tested range (the Windows example uses 3.12;
+substitute another installed, tested version if needed). The commands call the virtual
+environment's own interpreter, so activation and system-wide installation are
+unnecessary. Dependency installation may need network access to your configured
+package index (or a locally prepared dependency cache). To build instead from
+the verified source distribution, substitute
+`quantum_noise_profiler-0.3.0.tar.gz` for the wheel filename; this also requires
+the build dependencies declared by the package.
+
+The version command should print `qnp 0.3.0`. **The demo is synthetic:** it
+prints strict JSON with `"evidence_kind": "synthetic_demonstration"` using
+deterministic invented counts. It is not a device measurement, a validation
+experiment, or evidence of hardware warning accuracy. No provider account,
+quantum SDK or hardware job is needed.
+
+### 3. Optional: regenerate the recorded evidence explorer
+
+Unlike the two distribution assets, the [full v0.3.0 tagged repository](https://github.com/topherchris420/quantum-noise-profiler/tree/v0.3.0)
+includes the recorded results. For example, clone the exact tag
+(`git clone --branch v0.3.0 --depth 1 https://github.com/topherchris420/quantum-noise-profiler.git`),
+then run from inside that checkout using the installed `qnp` environment
+(activate it or substitute its absolute Python path):
+
+```sh
+python -m qnp report --results-dir results --output qnp-evidence.html
+```
+
+Open the HTML locally. Reports never overwrite `results/`; use `--force` only
+to replace an existing HTML export.
+[Explorer guide and verification scope →](docs/EVIDENCE_EXPLORER.md)
 
 ## What the evidence says
 
