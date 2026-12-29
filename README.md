@@ -1,23 +1,32 @@
-# Quantum Noise Profiler
+<h1 align="center">Quantum Noise Profiler</h1>
 
-### Every warning needs evidence.
+<p align="center"><strong>Every warning needs evidence.</strong></p>
 
-**An open research instrument for tracking qubit noise, inspecting uncertainty,
-and knowing when the data cannot support an answer.**
+<p align="center">An open research instrument for tracking qubit noise, inspecting uncertainty,<br>
+and knowing when the data cannot support an answer.</p>
+
+<p align="center">
+  <a href="#explore-the-real-hardware-data"><strong>Explore the evidence (no install)</strong></a> ·
+  <a href="#install-the-v030-release">Install v0.3.0</a> ·
+  <a href="#use-the-monitor">Use the Python API</a> ·
+  <a href="#what-the-evidence-says">Results and limits</a> ·
+  <a href="#reproduce-and-verify">Reproduce</a>
+</p>
 
 Quantum Noise Profiler (`qnp`) separates vendor calibration records, estimates
 from ordinary workloads, and dedicated measurements. Its monitoring engine
 reports the evidence behind each warning. Its offline explorer lets you inspect
 the first physical-QPU experiment, down to the recorded shot counts.
 
-[Explore the evidence](#explore-the-real-hardware-data) · [Install v0.3.0](#install-the-v030-release) · [Use the Python API](#use-the-monitor) · [Results and limits](#what-the-evidence-says) · [Reproduce](#reproduce-and-verify)
-
 > **v0.3 research prototype · hardware warning accuracy is not established.**
 > The simulation study passed 40/40 preregistered criteria. The first real-device
 > pilot challenged the constant-rate assumption in 6/10 readout series.
 > Both findings are part of the result.
 
-![The offline evidence explorer showing the recorded IBM Fez pilot, selectable qubits, readout traces and original assumption checks](docs/assets/evidence-explorer.png)
+<p align="center">
+  <a href="#explore-the-real-hardware-data"><img src="docs/assets/evidence-explorer.png" alt="The offline evidence explorer showing the recorded IBM Fez pilot, selectable qubits, readout traces and original assumption checks" width="1000"></a><br>
+  <sub>The recorded IBM Fez pilot in the offline explorer. Historical warnings are not ground-truth labels.</sub>
+</p>
 
 ## Explore the real hardware data
 
