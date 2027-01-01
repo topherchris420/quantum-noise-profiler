@@ -41,6 +41,8 @@ Under **Signals**, choose qubit 108 and **Prepared 1 → measured 0** to inspect
 the recorded excursion, including its recovery and the underlying counts.
 The historical warnings are not ground-truth labels for hardware degradation.
 
+**v0.3.0 limitation:** The Direction menu omits “Prepared 0 → measured 1” as a separate choice. Choose **Both** to see that trace alongside the other direction. Table links select the qubit but not the requested direction; check Direction after following one.
+
 The explorer lets you:
 
 - **Inspect a qubit:** compare both readout directions, step through 12 recorded
